@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedMaster Career Copilot · Free career check by Sandesh Siddaram</title>
+<meta name="description" content="Why is your job search stuck? Free 2-minute check, score out of 100, 4-week plan and resume help. For leaders, senior and mid-level professionals and freshers. By Sandesh Siddaram, LinkedMaster.">
+<meta property="og:title" content="LinkedMaster Career Copilot: free career check">
+<meta property="og:description" content="Find out why your job search is stuck in under 2 minutes. Free, by Sandesh Siddaram.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://copilot.linkedmaster.com/awards.jpg">
+<meta name="theme-color" content="#0b1720">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1720'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23e8b84b'%3ELM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=Fraunces:ital,wght@0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm, honest career check-up and coach. Plain words, no hype.
+   IDEA: a doctor's health check for a job search: vitals, diagnosis, prescription.
+   PICTURE: the check itself, then a score ring with five vital bars.
+   COLOUR and TYPE: LinkedMaster deep teal-navy band, gold for the score, teal for progress. Sora + Inter.
+   LAYOUT: one working column up to 1100px, tabs on top, stacks clean on phones. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1720);--ink:light-dark(#0f1a22,#e8eef2);--mut:light-dark(#566673,#9db0bd);
+--line:light-dark(#dfe6eb,#1f3342);--card:light-dark(#f4f7f9,#102230);--card2:light-dark(#ffffff,#0e1d29);
+--deep:#0b1720;--deep2:#12293a;--gold:#e8b84b;--goldt:light-dark(#8a6411,#f0c868);
+--teal:light-dark(#127a70,#2bb3a3);--tealbg:light-dark(#e2f4f1,#123a39);--warn:light-dark(#9a3b12,#f3a37a);--warnbg:light-dark(#fdeee6,#3a2219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.12;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,46px)}h2{font-size:clamp(22px,3vw,30px)}h3{font-size:18px}
+p{margin:0 0 .8em}a{color:var(--teal)}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+header{background:var(--deep);color:#e8eef2;position:sticky;top:0;z-index:5}
+.top{display:flex;align-items:center;gap:12px;padding-block:12px;flex-wrap:wrap}
+.brand{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:17px;color:#fff;text-decoration:none}
+.brand b{color:var(--gold)}
+.chip{font-size:13px;border:1px solid #2a4558;border-radius:99px;padding:3px 10px;color:#b9cad6}
+nav{display:flex;gap:4px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+nav a{flex:none;color:#b9cad6;text-decoration:none;padding:8px 14px;border-radius:99px;font-size:15px;min-height:40px;display:flex;align-items:center}
+nav a.on{background:var(--gold);color:#0b1720;font-weight:600}
+nav a:hover:not(.on){background:#16324a;color:#fff}
+.hero{background:var(--deep);color:#e8eef2;padding:28px 0 36px}
+.hero p{color:#b9cad6;max-width:62ch;font-size:17px}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.trust span{font-size:14px;background:var(--deep2);border-radius:8px;padding:6px 10px;color:#d5e2ea}
+main{padding:28px 0 40px}
+section.view{display:none;padding-top:8px}section.view.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,24px);margin-bottom:16px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+label.f{display:block;font-weight:600;font-size:15px;margin-bottom:12px}
+label.f small{font-weight:400;color:var(--mut)}
+input[type=text],select,textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card2);min-height:46px}
+textarea{min-height:96px;resize:vertical}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.opt{border:1px solid var(--line);background:var(--card2);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer;text-align:left;line-height:1.3}
+.opt:hover{border-color:var(--teal)}
+.opt.on{background:var(--tealbg);border-color:var(--teal);font-weight:600}
+.q{padding:16px 0;border-top:1px solid var(--line)}.q:first-of-type{border-top:0}
+.q.miss{background:var(--warnbg);border-radius:10px;padding-inline:12px}
+.qt{font-weight:600}
+.area-h{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.area-h span{color:var(--mut);font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:12px 18px;min-height:46px;font-weight:600;cursor:pointer;text-decoration:none;background:var(--gold);color:#0b1720}
+.btn.alt{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.btn.teal{background:var(--teal);color:#fff}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.prog{position:sticky;top:104px;z-index:2;background:var(--bg);padding:10px 0;display:flex;gap:12px;align-items:center}
+.bar{flex:1;height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal);width:0;transition:width .3s}
+.muted{color:var(--mut)}.small{font-size:14px}
+.scorebox{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:28px;align-items:center}
+.ring{width:100%;max-width:220px;aspect-ratio:1}
+.vit{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.vit:last-child{border-bottom:0}
+.vit .t{height:12px;background:var(--line);border-radius:9px;overflow:hidden}
+.vit .t i{display:block;height:100%;background:var(--teal);border-radius:9px}
+.vit b{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{font-size:13px;padding:2px 8px;border-radius:6px;background:var(--line);white-space:nowrap}
+.tag.weak{background:var(--warnbg);color:var(--warn)}.tag.ok{background:var(--tealbg);color:var(--teal)}
+.pain{border-left:0;position:relative;padding-left:52px}
+.pain .n{position:absolute;left:16px;top:20px;width:26px;height:26px;border-radius:50%;background:var(--deep);color:var(--gold);font-weight:700;display:grid;place-items:center;font-size:14px}
+.pain .why{color:var(--mut)}
+.fact .n{font-family:Sora;font-size:clamp(30px,4vw,40px);font-weight:700;color:var(--goldt);line-height:1}
+.fact .src{font-size:13px;color:var(--mut);margin:8px 0 0}
+.note{background:var(--tealbg);border-radius:12px;padding:14px 16px;margin-bottom:16px}
+.note.w{background:var(--warnbg)}
+.week h3{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.task{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.task input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--teal)}
+.task.done span{text-decoration:line-through;color:var(--mut)}
+.task em{font-style:normal;font-size:12px;background:var(--gold);color:#0b1720;border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap}
+.tools{display:flex;gap:8px;overflow-x:auto;margin-bottom:16px;scrollbar-width:thin}
+.tools button{flex:none;border:1px solid var(--line);background:var(--card2);border-radius:99px;padding:9px 16px;min-height:44px;cursor:pointer}
+.tools button.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.out{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:16px;min-height:80px;margin-top:14px;line-height:1.6}
+.out:empty{display:none}
+.msg{padding:12px 14px;border-radius:12px;margin:8px 0;white-space:pre-wrap;max-width:88%}
+.msg.u{background:var(--deep);color:#fff;margin-left:auto}
+.msg.a{background:var(--card2);border:1px solid var(--line)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.presets button{border:1px dashed var(--line);background:transparent;border-radius:99px;padding:8px 12px;cursor:pointer;min-height:40px;font-size:14px}
+details{border-top:1px solid var(--line);padding:12px 0}details summary{cursor:pointer;font-weight:600;min-height:32px}
+details p{margin-top:8px;color:var(--mut)}
+.cta{background:var(--deep);color:#e8eef2;padding:36px 0}
+.cta .card{background:var(--deep2);border-color:#20394b;color:#e8eef2}
+.cta .card p{color:#b9cad6}
+.cta .btn.alt{color:#fff;border-color:#3a566a}
+.empty{text-align:center;padding:40px 16px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(120px);background:var(--deep);color:#fff;padding:12px 18px;border-radius:10px;transition:transform .25s;z-index:9;max-width:90vw}
+#toast{visibility:hidden}#toast.on{transform:translateX(-50%) translateY(0);visibility:visible}
+footer{padding:20px 0;font-size:14px;color:var(--mut)}
+@media(max-width:600px){.scorebox{grid-template-columns:1fr;justify-items:center}.vit{grid-template-columns:minmax(0,1fr) auto}.vit .t{grid-column:1/-1;order:3}.prog{top:96px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* v2 additions */
+.brand small{font-family:Inter;font-weight:500;color:#b9cad6;margin-left:4px}
+.top .sp{flex:1}
+.top .btn{min-height:38px;padding:8px 14px;font-size:14px}
+.cta-in{background:var(--deep);color:#e8eef2;border-radius:14px;padding:clamp(18px,2.6vw,26px);margin:22px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:center}
+.cta-in h3{color:#fff;margin-bottom:6px}.cta-in p{color:#b9cad6;margin:0;font-size:15px}
+.cta-in .btn.alt{color:#fff;border-color:#3a566a}
+.soon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin-top:10px}
+.soon div{border:1px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:15px}
+.soon b{display:block;font-family:Sora;font-size:15px}
+.soon span{color:var(--mut);font-size:13px}
+.hero .soon div{border-color:#2a4558;color:#d5e2ea}.hero .soon span{color:#9db0bd}
+.goal{font-weight:600;margin:4px 0 10px}
+.snote{border-left:3px solid var(--gold);padding:8px 12px;background:var(--card2);border-radius:0 10px 10px 0;font-size:15px;margin:10px 0}
+.snote b{color:var(--goldt)}
+.task{flex-wrap:nowrap}
+.task .tb{flex:1}
+.task .tt{font-weight:600}
+.task .th{color:var(--mut);font-size:15px;margin-top:2px}
+.task .tm{display:flex;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:4px}
+.task .tm span{background:var(--line);border-radius:6px;padding:1px 7px}
+.task.done .tt{text-decoration:line-through;color:var(--mut)}
+table.tg{width:100%;border-collapse:collapse;font-size:15px}
+table.tg th,table.tg td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}
+table.tg th:first-child,table.tg td:first-child{text-align:left}
+.drop{display:block;border:2px dashed var(--line);border-radius:14px;padding:22px;text-align:center;background:var(--card2);cursor:pointer}
+.drop.over{border-color:var(--teal);background:var(--tealbg)}
+.drop input{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chips span{font-size:14px;background:var(--tealbg);color:var(--teal);border-radius:99px;padding:3px 10px}
+.chips.w span{background:var(--warnbg);color:var(--warn)}
+.fix{border-top:1px solid var(--line);padding:12px 0}
+.fix:first-child{border-top:0}
+.fix .ex{font-size:15px;background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:6px}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;border-top:1px solid var(--line);padding:10px 0;font-size:15px}
+.ba div:first-child{color:var(--mut)}
+.rsm{background:#fff;color:#111;border-radius:6px;padding:clamp(18px,4vw,40px);font:14px/1.45 Calibri,Arial,sans-serif;box-shadow:0 1px 3px #0003;max-width:820px}
+.rsm h1{font:700 24px/1.2 Calibri,Arial,sans-serif;margin:0;color:#111}
+.rsm .hl{font-weight:600;color:#333;margin:2px 0}.rsm .ct{color:#444;font-size:13px}
+.rsm h4{font:700 13px Calibri,Arial;letter-spacing:.06em;border-bottom:1px solid #999;margin:16px 0 6px;padding-bottom:2px;color:#111}
+.rsm ul{margin:4px 0 8px;padding-left:18px}.rsm li{margin:2px 0}
+.rsm .jr{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700;margin-top:8px}
+.rsm .jr span{font-weight:400;color:#444}
+#modal{position:fixed;inset:0;background:#0009;display:grid;place-items:center;z-index:20;padding:16px}
+#modal .box{background:var(--bg);color:var(--ink);border-radius:16px;max-width:460px;width:100%;padding:24px;box-shadow:0 10px 40px #0006}
+#modal .heart{font-family:Sora,Inter,sans-serif;font-size:34px;color:var(--goldt);line-height:1}
+#modal .col{display:grid;gap:10px;margin-top:16px}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.steps span{font-size:13px;padding:4px 10px;border-radius:99px;background:var(--line)}
+.steps span.on{background:var(--gold);color:#0b1720;font-weight:600}
+@media(max-width:600px){.cta-in{grid-template-columns:1fr}.ba{grid-template-columns:1fr}.top .chip,.hm{display:none}.top{flex-wrap:nowrap}.brand small{display:none}}
+.cta-sub{font-size:13px!important;color:#9db0bd!important;margin-top:6px!important}
+.ctab{display:grid;gap:8px;min-width:240px}
+.ctab .lk{color:#e8b84b;font-size:14px;text-align:center}
+.steps5{padding-left:20px;margin:0 0 14px}.steps5 li{margin:6px 0}
+.pill{display:inline-block;font-size:12px;font-weight:600;border-radius:99px;padding:2px 10px;background:var(--tealbg);color:var(--teal);margin-bottom:8px}
+.pill.gold{background:#f6e7c1;color:#7a5a12}
+.about{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:28px;align-items:start;margin-bottom:20px}
+.about .lead{font-size:18px;font-weight:500}
+.ph{position:relative;width:100%;max-width:220px;aspect-ratio:1;border-radius:50%;overflow:hidden;background:var(--deep);display:grid;place-items:center;border:4px solid var(--gold)}
+.ph span{font:700 64px Sora,Inter,sans-serif;color:var(--gold)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:14px}
+.facts b{color:var(--goldt)}
+.book{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:24px;align-items:center}
+.cover{position:relative;aspect-ratio:2/3;border-radius:6px;overflow:hidden;background:linear-gradient(160deg,#12293a,#0b1720);box-shadow:6px 8px 20px #0004}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.cover .fc{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:16px;color:#fff;text-align:center;gap:6px}
+.cover .fc b{font:700 24px/1.1 Sora,Inter,sans-serif;color:#e8b84b}.cover .fc i{font-style:normal;font-size:13px;color:#b9cad6;margin-top:16px}
+#m-sh,#m-ty{margin-top:14px}
+@media(max-width:600px){.about,.book{grid-template-columns:1fr;justify-items:start}.ph{max-width:160px}.cover{max-width:180px}.ctab{min-width:0}}
+
+nav a.star{color:#e8b84b;font-weight:600}nav a.star.on{color:#0b1720}
+.chero{display:grid;grid-template-columns:120px minmax(0,1fr);gap:22px;align-items:center;background:linear-gradient(135deg,#0b1720,#16324a);color:#e8eef2;border-radius:16px;padding:clamp(18px,3vw,30px);margin-bottom:16px}
+.chero h2{color:#fff}.chero p{color:#c8d6e0;margin:0}.medal svg{width:100%;height:auto;filter:drop-shadow(0 6px 12px #0006)}
+.rw .ic{font-size:30px;line-height:1;color:var(--goldt);margin-bottom:8px}
+.tick{display:flex;gap:10px;align-items:flex-start;font-size:15px}.tick input{width:22px;height:22px;flex:none;margin-top:1px;accent-color:var(--teal)}
+.certc{width:100%;max-width:440px;height:auto;border-radius:8px;box-shadow:0 4px 18px #0003;display:block}
+.hall{display:grid;gap:8px}.hall div{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding:8px 0}
+.hall b{color:var(--goldt)}
+@media(max-width:600px){.chero{grid-template-columns:1fr}.medal{width:90px}}
+
+.aw{margin:0;width:100%;max-width:260px;border-radius:14px;overflow:hidden;border:3px solid var(--gold);background:#fcfefb;box-shadow:0 8px 24px #0002}
+.aw img{display:block;width:100%;height:auto}
+.about{grid-template-columns:minmax(0,260px) minmax(0,1fr)}
+.cover2{max-width:300px}.cover2 img{display:block;width:100%;height:auto;border-radius:8px}
+.book{grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+.book .lead{font-size:18px;font-weight:600}
+ul.ticks{list-style:none;padding:0;margin:0 0 12px}ul.ticks li{padding:4px 0 4px 26px;position:relative}ul.ticks li:before{content:"\2713";position:absolute;left:0;color:var(--gold);font-weight:700}
+.intl{font-size:13px;color:#6b7c88;margin:10px 0 0;line-height:1.5}.intl a{color:inherit;text-decoration:underline;font-weight:600}
+.intl.hi{background:#fff6dc;color:#5a4300;border:1px solid #e8b84b;border-radius:8px;padding:8px 12px}
+.cta .intl{color:#9db0bd}.cta .intl.hi{background:#2a2410;color:#f3d98a;border-color:#8a6d1f}
+.cta-in .intl{grid-column:1/-1}
+.bookstrip{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:18px;padding:14px 16px;border:1px solid #20394b;border-radius:12px;background:var(--deep2)}
+.bookstrip img{width:72px;height:auto;border-radius:4px;background:#fff}
+.bookstrip div{flex:1;min-width:200px;display:grid;gap:2px}.bookstrip span{color:#b9cad6;font-size:14px}
+.bookstrip .lk{color:#e8b84b;font-size:14px}
+@media(max-width:600px){.aw{max-width:220px}.cover2{max-width:240px}}
+.cta-in .intl{color:#9db0bd}.cta-in .intl.hi{background:#2a2410;color:#f3d98a;border-color:#8a6d1f}
+#modal .intl{margin-top:12px}
+@media(max-width:700px){.about,.book{grid-template-columns:1fr;justify-items:start}.aw{max-width:230px}.cover2{max-width:260px}.bookstrip .btn{flex:1}}
+
+/* v2.4 layout: wider page, full nav, purpose panel */
+.wrap{max-width:1600px;padding-inline:clamp(16px,3vw,40px)}
+@media(min-width:900px){nav{flex-wrap:wrap;overflow:visible;row-gap:4px;gap:2px}nav a{padding:7px 12px;font-size:14.5px;min-height:36px}}
+@media(max-width:899px){nav{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.hero p{max-width:60ch}
+.why{background:var(--deep2);border:1px solid #2a4558;border-left:4px solid var(--gold);border-radius:14px;padding:clamp(18px,2.4vw,28px)}
+.why h2{color:var(--gold);font-size:clamp(20px,2.2vw,26px)}
+.why p{color:#d5e2ea!important;font-size:16px!important;margin-bottom:.7em}
+.why .sig{display:flex;align-items:center;gap:12px;margin:14px 0}
+.why .sig img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.why .sig div{display:grid}.why .sig span{font-size:13px;color:#9db0bd}
+@media(max-width:899px){.hgrid{grid-template-columns:1fr}}
+#v-check{scroll-margin-top:130px}
+.webnote{background:#fff6dc;border:1px solid #e8b84b;color:#4a3800;border-radius:12px;padding:14px 16px;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.webnote .btn{margin-left:auto}.ai-off a{font-weight:600}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <a class="brand" href="#check">Linked<b>Master</b> <small>Career Copilot</small></a>
+  <span class="chip">Free · Built on Claude</span>
+  <span class="sp"></span>
+  <a class="btn" data-link="community" href="#">Join free<span class="hm"> community</span></a>
+ </div>
+ <div class="wrap"><nav id="nav">
+  <a href="#start">Start here</a><a href="#champions" class="star">★ Champions</a><a href="#check">1. Check</a><a href="#score">2. Score</a><a href="#plan">3. Plan</a><a href="#resume">4. Resume</a><a href="#suggest">Suggestion box</a><a href="#market">5. Market</a><a href="#ai">6. AI help</a><a href="#report">7. Report</a><a href="#about">About Sandesh</a><a href="#help">Help</a>
+ </nav></div>
+</header>
+
+<div class="hero" id="hero">
+ <div class="wrap hgrid">
+  <div>
+   <h1>Why is your job search stuck?<br>Find out in under 2 minutes.</h1>
+   <p>Free for leaders, senior and mid-level professionals, and freshers. Get a score out of 100, your biggest problems, a detailed 4-week plan you can download, a resume review and rewrite, real market numbers, and AI help for LinkedIn and messages.</p>
+   <p style="margin-top:4px"><a href="#start" style="color:var(--gold)">New here? Read the 1-minute guide</a></p>
+   <div class="trust"><span>Free. No sign-up.</span><span>Your answers stay in your browser.</span><span>AI help runs on your own Claude account.</span></div>
+   <p style="margin-top:18px"><a class="btn" href="#q-start" id="go-check">Start my free check ↓</a></p>
+  </div>
+  <aside class="why" id="why">
+   <h2>Why I made this free</h2>
+   <p>Every day 5 to 6 people message or call me for job help. I can't reply to everyone one by one.</p>
+   <p>Many of them tell me they are tired of paying big money for coaching, resume writing and LinkedIn services.</p>
+   <p>Most job search problems are the same few, and they can be fixed. So I put my 24 years of hiring and leadership experience into this tool and made it free. For every level, in every country.</p>
+   <p>Use it. If it helps you, share it with one more person who needs it. And join our free community, where we talk every week.</p>
+   <div class="sig"><img src="sandesh.jpg" alt="" onerror="this.remove()"><div><b>Sandesh Siddaram</b><span>Founder, LinkedMaster · 97K on LinkedIn</span></div></div>
+   <a class="btn" data-link="community" href="#">Join the free community</a>
+  </aside>
+ </div>
+</div>
+
+<main class="wrap">
+<div class="webnote" id="webnote" hidden><b>This part uses AI and runs inside Claude.</b> Open the Claude version of this tool to use it. A free Claude account is enough to start. Everything else on this site works right here. <a class="btn" id="web-open" href="#" target="_blank" rel="noopener">Open the AI version</a></div>
+
+<section class="view" id="v-start">
+ <h2>Start here: how this works</h2>
+ <p class="muted">A free career tool from Sandesh Siddaram. It finds why your job search is stuck, gives you a plan, and fixes your resume. Takes about 2 minutes to start.</p>
+ <div class="card"><h3>5 steps</h3>
+  <ol class="steps5"><li><b>Do the check.</b> 15 quick questions. No AI needed, works for everyone.</li><li><b>See your score.</b> Your 3 biggest problems and how to fix them.</li><li><b>Follow the 4-week plan.</b> Tick tasks here, or download it as an Excel tracker.</li><li><b>Fix your resume.</b> Upload it, get a review, then a rewritten Word file.</li><li><b>Download your report.</b> Everything in one file you can keep.</li></ol>
+  <a class="btn" href="#check">Start the check</a></div>
+ <div class="g2">
+  <div class="card"><h3>Quick vs Detailed buttons</h3><p><b>Quick</b> uses Claude Sonnet. Fast, good answers, works on the free Claude plan.</p><p><b>Detailed</b> asks for Claude Opus, the stronger model. It reads more carefully and writes deeper answers. Opus needs a paid Claude plan (Pro or above). On the free plan, Detailed still works but quietly uses Sonnet.</p></div>
+  <div class="card"><h3>Free Claude vs Claude Pro</h3><p><b>Free plan:</b> Sonnet only. Usage limits reset every 5 hours, with a weekly limit too. There is no fixed number of uses. As a rough guide, you can try each AI feature a few times before you need a break. The check, score, plan, Excel and market tabs need no AI and are always free.</p><p><b>Pro plan:</b> about US$20 a month (check the price in your country). Much more usage and Opus for the Detailed buttons. Worth it only if you will use Claude often.</p></div>
+  <div class="card"><h3>Your privacy</h3><p>Your answers and resume stay in this browser on this device. AI requests go to Claude under your own login. Sandesh does not see what you type.</p></div>
+  <div class="card"><h3>If you hit a limit</h3><p>Wait for the reset (up to 5 hours), or use Quick buttons, which use less. Your answers are saved, so nothing is lost.</p></div>
+ </div>
+ <h2 style="margin-top:12px">Ways to get help from Sandesh</h2>
+ <div class="grid3">
+  <div class="card"><span class="pill">Free</span><h3>Weekly community discussion call</h3><p>Once a week, an open video call in the WhatsApp community. Up to 32 people. Ask your questions, hear what others are facing, talk to Sandesh directly. Day and time are announced in the group.</p><a class="btn alt" data-link="community" href="#">Join the free community</a></div>
+  <div class="card"><span class="pill gold">₹999</span><h3>5-person Career Clinic, 60 minutes</h3><p>A structured session for 5 people. Before the call you share your resume and your problem. Sandesh studies all 5 cases. On the call each person's problem is solved, one by one, and you learn from the other 4 cases too.</p><a class="btn" data-link="group" href="#">Book a clinic seat</a></div>
+  <div class="card"><span class="pill gold">₹1,999</span><h3>Private call, 20 minutes</h3><p>Just you and Sandesh. Best for one focused question or anything confidential: salary, your current employer, a quiet job search, an offer decision.</p><a class="btn alt" data-link="call" href="#">Book a private call</a></div>
+ </div>
+</section>
+
+<section class="view" id="v-champions">
+ <div class="chero">
+  <div class="medal" aria-hidden="true"><svg viewBox="0 0 120 150"><path d="M38 0h18l10 40H48zM64 0h18L72 40H54z" fill="#c9302c"/><circle cx="60" cy="88" r="46" fill="#e8b84b"/><circle cx="60" cy="88" r="37" fill="none" stroke="#fff4cf" stroke-width="3"/><path d="M60 62l7.6 15.4 17 2.5-12.3 12 2.9 16.9L60 100.8l-15.2 8 2.9-16.9-12.3-12 17-2.5z" fill="#fff8e1"/></svg></div>
+  <div><span class="pill gold">Career Champions</span><h2>Help one job seeker today. Become a LinkedMaster Career Champion.</h2>
+  <p>Every day people lose months, and money, in a job search that a few simple fixes could solve. You can change that for someone today: send them to these free tools and the free community. The people who bring in the most job seekers are honoured every week, with a certificate signed by Sandesh Siddaram.</p></div>
+ </div>
+ <div class="grid3">
+  <div class="card rw"><div class="ic">★</div><h3>Champion of the Week</h3><p>The top 3 each week get a signed <b>Career Champion certificate</b>, a place in the Hall of Champions, and a thank-you in the community.</p></div>
+  <div class="card rw"><div class="ic">🏆</div><h3>Champion of the Month</h3><p>The number 1 of the month gets a <b>free personal career guidance call</b> with Sandesh, and a <b>personal introduction in his network</b> where the fit is right.</p></div>
+  <div class="card rw"><div class="ic">♥</div><h3>The real reward</h3><p>Someone gets a job a few weeks sooner because you shared a link. That is the best certificate.</p></div>
+ </div>
+ <div class="card" id="ch-gen">
+  <h3>Create your Champion link</h3>
+  <p class="small muted">Your link takes people to the free community sign-up. Every person who joins through your link is counted for you.</p>
+  <div class="grid2"><label class="f">Your full name<input type="text" id="ch-n" maxlength="60" autocomplete="name"></label><label class="f">WhatsApp number<input type="text" id="ch-p" maxlength="18" inputmode="tel" placeholder="+91 98xxxxxxxx"></label><label class="f">Email<input type="text" id="ch-e" maxlength="80" inputmode="email" autocomplete="email"></label></div>
+  <label class="tick"><input type="checkbox" id="ch-ok"> I agree that Sandesh Siddaram may contact me about the Champion programme and show my name if I win.</label>
+  <div class="row" style="margin-top:12px"><button class="btn" id="ch-make">Create my Champion link</button></div>
+  <div id="ch-out" hidden>
+   <div class="note"><b>Step 1. Activate your link</b> so your joins are counted.<div class="row" style="margin-top:8px"><a class="btn" id="ch-act" href="#" target="_blank" rel="noopener">Activate my Champion link</a></div></div>
+   <p><b>Step 2. Share it</b> with job seekers, your groups and your Status.</p>
+   <div class="out" id="ch-link" style="min-height:0"></div>
+   <div class="row" style="margin-top:10px"><a class="btn teal" id="ch-wa" href="#" target="_blank" rel="noopener">Share on WhatsApp</a><button class="btn alt" id="ch-cp">Copy message</button><button class="btn alt" id="ch-cl">Copy link only</button></div>
+  </div>
+ </div>
+ <div class="card"><h3>Hall of Champions</h3><div id="hall"></div></div>
+ <div class="card"><h3>The certificate</h3><p class="small muted">This is what Champions receive, signed by Sandesh. Winners can post it on WhatsApp Status and LinkedIn.</p>
+  <canvas id="cert" width="1080" height="1350" class="certc"></canvas>
+  <div class="row" style="margin-top:12px"><button class="btn alt" id="cert-dl">Download sample</button></div>
+  <div id="issuer" hidden class="note" style="margin-top:16px"><b>Issue a certificate</b> <span class="small muted">(only you can see this)</span>
+   <div class="grid2" style="margin-top:8px"><label class="f">Winner name<input type="text" id="is-n" maxlength="60"></label><label class="f">Award<select id="is-t"><option value="w">Champion of the Week</option><option value="m">Champion of the Month</option></select></label><label class="f">Period<input type="text" id="is-d" maxlength="40" placeholder="e.g. Week of 30 Nov 2026"></label><label class="f">Job seekers brought in<input type="text" id="is-c" maxlength="5" inputmode="numeric"></label><label class="f">Certificate ID<input type="text" id="is-id" maxlength="24"></label></div>
+   <div class="row"><button class="btn" id="is-go">Preview</button><button class="btn alt" id="is-dl">Download certificate (PNG)</button></div></div>
+ </div>
+ <div class="card"><h3>Fair play</h3><ul class="small"><li>Only real, unique people who register through your link are counted. Duplicates and fake numbers are removed.</li><li>Weeks run Monday to Sunday. Winners are announced in the community every Monday.</li><li>Sandesh's count is final. Certificates are listed in the Hall of Champions, so anyone can check one is real.</li></ul></div>
+</section>
+
+<section class="view" id="v-check">
+ <div class="card">
+  <h2>About you</h2>
+  <p class="muted small">This changes the advice, plan and numbers you get. Name is optional.</p>
+  <div class="q" id="qp-l" style="border-top:0;padding-top:0"><div class="qt">Your level</div><div class="opts" id="p-l"></div></div>
+  <div class="q" id="qp-s"><div class="qt">Your situation</div><div class="opts" id="p-s"></div></div>
+  <div class="grid2" style="margin-top:12px">
+   <label class="f">Your first name <small>(optional)</small><input type="text" id="p-n" autocomplete="given-name" maxlength="40"></label>
+   <label class="f">Country you want to work in<select id="p-c"></select></label>
+   <label class="f">Your field<select id="p-f"></select></label>
+   <label class="f">Current or last role <small>(or your degree, if fresher)</small><input type="text" id="p-r" maxlength="80" placeholder="e.g. Senior Production Manager"></label>
+   <label class="f">Role you want next<input type="text" id="p-t" maxlength="80" placeholder="e.g. Plant Head"></label>
+   <label class="f">How long have you been looking?<select id="p-w"></select></label>
+  </div>
+ </div>
+ <div class="prog"><div class="bar"><i id="pbar"></i></div><span class="small muted" id="ptxt">0 of 15</span></div>
+ <div id="qs"></div>
+ <div class="row"><button class="btn" id="go">See my score</button><span class="small muted" id="gomsg"></span></div>
+</section>
+
+<section class="view" id="v-score"></section>
+<section class="view" id="v-plan"></section>
+
+<section class="view" id="v-resume">
+ <h2>Resume review and rewrite</h2>
+ <p class="muted">Upload your resume. Get an honest score and a list of fixes. Then answer 5 questions and get a rewritten, ATS-friendly resume you can download as a Word file and edit.</p>
+ <div class="note w small ai-off" hidden>Resume review needs Claude. <a class="ai-link" href="#" target="_blank" rel="noopener">Open the AI version of this tool</a> (free Claude account is enough).</div>
+ <div class="steps" id="r-steps"><span data-s="1">1. Upload</span><span data-s="2">2. Review</span><span data-s="3">3. Rewrite</span></div>
+ <div class="card">
+  <h3>1. Your current resume</h3>
+  <label class="drop" id="drop"><input type="file" id="r-file" accept=".pdf,.docx,.txt"><b>Tap to upload your resume</b><br><span class="small muted">PDF or Word (.docx), up to 5 MB. It stays on your device and goes only to Claude under your own login.</span></label>
+  <p class="small muted" id="r-fmsg" style="margin-top:8px"></p>
+  <label class="f">Or paste your resume text <small>(you can also correct the text we read from your file)</small><textarea id="r-text" style="min-height:160px" placeholder="Paste your full resume here"></textarea></label>
+ </div>
+ <div class="card">
+  <h3>2. Review my resume</h3>
+  <p class="small muted">Quick review is short and works on any plan. Detailed review goes line by line and uses a stronger model.</p>
+  <div class="row"><button class="btn alt" data-rv="0">Quick review</button><button class="btn" data-rv="1">Detailed review</button></div>
+  <div id="rv-out"></div>
+ </div>
+ <div class="card">
+  <h3>3. Rewrite my resume</h3>
+  <p class="small muted">5 questions. The better your answers, the better the resume. Nothing is made up: where a number is missing you will see [add number].</p>
+  <label class="f">1. The role you are targeting<input type="text" id="w-role" maxlength="100"></label>
+  <label class="f">2. Paste one job post you like <small>(optional, but it makes the keywords much better)</small><textarea id="w-jd" placeholder="Paste the job description"></textarea></label>
+  <label class="f">3. Your 3 proudest results, with numbers<textarea id="w-wins" placeholder="e.g. Cut scrap from 6% to 2.5% in 9 months. Launched a new line worth ₹40 Cr a year."></textarea></label>
+  <label class="f">4. Skills and tools you want to highlight<input type="text" id="w-skills" maxlength="300" placeholder="e.g. Lean, SAP PP, team building, P&amp;L"></label>
+  <label class="f">5. Anything to explain or play down? <small>(gap, layoff, short job, career switch)</small><input type="text" id="w-hide" maxlength="300" placeholder="e.g. 8-month gap in 2025 after layoff"></label>
+  <label class="f">Length<select id="w-len"><option value="1">1 page</option><option value="2" selected>2 pages</option><option value="3">Up to 3 pages (senior leaders)</option></select></label>
+  <div class="row"><button class="btn alt" data-rw="0">Quick rewrite</button><button class="btn" data-rw="1">Best quality rewrite</button></div>
+  <p class="small muted" id="rw-msg"></p>
+  <div id="rw-out"></div>
+ </div>
+ <div class="row"><button class="btn alt stop" hidden>Stop</button></div>
+ <div id="r-cta"></div>
+</section>
+
+<section class="view" id="v-suggest">
+ <h2>Suggestion box</h2>
+ <p class="muted">This tool is free because of people like you. Tell Sandesh what helped and what's missing. Every answer decides what free tool he builds next for job seekers. Takes 30 seconds, all taps.</p>
+ <div class="card" id="fb">
+  <div class="q" style="border-top:0;padding-top:0"><div class="qt">1. How useful was this tool for you?</div><div class="opts" data-fq="use" data-one="1"><button class="opt" type="button">Not useful</button><button class="opt" type="button">A little</button><button class="opt" type="button">Useful</button><button class="opt" type="button">Very useful</button><button class="opt" type="button">Life-saver</button></div></div>
+  <div class="q"><div class="qt">2. What helped you most? <small class="muted">(pick any)</small></div><div class="opts" data-fq="best"><button class="opt" type="button">Score and problems</button><button class="opt" type="button">4-week plan</button><button class="opt" type="button">Excel tracker</button><button class="opt" type="button">Resume review</button><button class="opt" type="button">Resume rewrite</button><button class="opt" type="button">Market numbers</button><button class="opt" type="button">LinkedIn help</button><button class="opt" type="button">Messages</button><button class="opt" type="button">Report</button></div></div>
+  <div class="q"><div class="qt">3. What should Sandesh build next? <small class="muted">(pick up to 3)</small></div><div class="opts" data-fq="next" data-max="3"><button class="opt" type="button">LinkedIn profile review</button><button class="opt" type="button">Interview practice</button><button class="opt" type="button">People finder for networking</button><button class="opt" type="button">Video lessons</button><button class="opt" type="button">Salary guide by role</button><button class="opt" type="button">Job leads</button><button class="opt" type="button">Career switch planner</button><button class="opt" type="button">Cover letter writer</button></div></div>
+  <div class="q"><div class="qt">4. Your biggest problem right now</div><div class="opts" data-fq="pain" data-one="1"><button class="opt" type="button">Not getting interview calls</button><button class="opt" type="button">Interviews but no offer</button><button class="opt" type="button">Not sure which role to target</button><button class="opt" type="button">Low salary offers</button><button class="opt" type="button">Switching career</button><button class="opt" type="button">Layoff or job gap</button><button class="opt" type="button">Stuck in current job</button><button class="opt" type="button">First job as a fresher</button></div></div>
+  <div class="q"><div class="qt">5. Would you recommend this to a friend?</div><div class="opts" data-fq="rec" data-one="1"><button class="opt" type="button">Yes</button><button class="opt" type="button">Maybe</button><button class="opt" type="button">No</button></div></div>
+  <label class="f" style="margin-top:12px">Anything else? <small>(optional)</small><textarea id="fb-c" maxlength="500" placeholder="One line is enough"></textarea></label>
+  <div class="row"><button class="btn" id="fb-send">Send to Sandesh</button><span class="small muted" id="fb-msg"></span></div>
+ </div>
+</section>
+
+<section class="view" id="v-market"></section>
+
+<section class="view" id="v-ai">
+ <h2>AI help, written for you</h2>
+ <p class="muted">These tools use your answers from the check. They run on Claude under your own Claude login, so Sandesh never sees what you type. <b>Quick answer</b> works on any Claude plan. <b>Better answer</b> uses a stronger model and works best with Claude Pro.</p>
+ <div class="note w small ai-off" hidden>AI help needs Claude. <a class="ai-link" href="#" target="_blank" rel="noopener">Open the AI version of this tool</a> (free Claude account is enough). Everything else here still works.</div>
+ <div class="tools" id="tools">
+  <button data-t="head" class="on">LinkedIn headline and About</button>
+  <button data-t="res">Fix my resume points</button>
+  <button data-t="out">Write a message</button>
+  <button data-t="chat">Ask the expert</button>
+ </div>
+ <div class="card" data-p="head">
+  <h3>LinkedIn headline and About</h3>
+  <label class="f">What are you best at? <small>(2 or 3 lines)</small><textarea id="h-best" placeholder="e.g. Running high-mix plants, fixing delivery and cost problems, building teams from scratch"></textarea></label>
+  <label class="f">2 or 3 results with numbers<textarea id="h-res" placeholder="e.g. Cut scrap from 6% to 2.5% in 9 months. Took on-time delivery from 72% to 95%."></textarea></label>
+  <div class="row"><button class="btn alt" data-run="head" data-b="0">Quick answer</button><button class="btn" data-run="head" data-b="1">Better answer</button><button class="btn alt" data-copy="o-head" hidden>Copy</button></div>
+  <div class="out" id="o-head"></div>
+ </div>
+ <div class="card" data-p="res" hidden>
+  <h3>Fix my resume points</h3>
+  <p class="small muted">For a full review and rewrite, use the Resume tab.</p>
+  <label class="f">Paste up to 6 points from your resume<textarea id="r-pts" style="min-height:150px" placeholder="- Responsible for production of the assembly line&#10;- Handled a team of operators&#10;- Worked on cost reduction projects"></textarea></label>
+  <div class="row"><button class="btn alt" data-run="res" data-b="0">Quick answer</button><button class="btn" data-run="res" data-b="1">Better answer</button><button class="btn alt" data-copy="o-res" hidden>Copy</button></div>
+  <div class="out" id="o-res"></div>
+ </div>
+ <div class="card" data-p="out" hidden>
+  <h3>Write a message</h3>
+  <div class="grid2">
+   <label class="f">Who is it for?<select id="m-who">
+    <option>An ex-colleague</option><option>An ex-boss</option><option>A recruiter or search firm</option><option>The hiring manager</option><option>Someone at a target company I don't know</option><option>Asking someone for a referral</option><option>A college senior or alumni</option></select></label>
+   <label class="f">Company <small>(optional)</small><input type="text" id="m-co" maxlength="80"></label>
+   <label class="f">Role <small>(optional)</small><input type="text" id="m-role" maxlength="80"></label>
+   <label class="f">Any link between you? <small>(optional)</small><input type="text" id="m-link" maxlength="120" placeholder="e.g. worked together at ABC 2018 to 2021"></label>
+  </div>
+  <div class="row"><button class="btn alt" data-run="out" data-b="0">Quick answer</button><button class="btn" data-run="out" data-b="1">Better answer</button><button class="btn alt" data-copy="o-out" hidden>Copy</button></div>
+  <div class="out" id="o-out"></div>
+ </div>
+ <div class="card" data-p="chat" hidden>
+  <h3>Ask the expert</h3>
+  <p class="muted small">Ask anything about your search. It knows your answers from the check.</p>
+  <div class="presets" id="presets"></div>
+  <div id="chatlog"></div>
+  <label class="f">Your question<textarea id="c-in" placeholder="Type your question"></textarea></label>
+  <div class="row"><button class="btn alt" data-run="chat" data-b="0">Quick answer</button><button class="btn" data-run="chat" data-b="1">Better answer</button><button class="btn alt" id="c-clear">Clear chat</button></div>
+ </div>
+ <div class="row"><button class="btn alt stop" hidden>Stop</button><span class="small muted" id="ai-msg"></span></div>
+ <div id="ai-cta"></div>
+</section>
+
+<section class="view" id="v-report"></section>
+
+<section class="view" id="v-about">
+ <div class="about">
+  <figure class="aw"><img src="awards.jpg" alt="Sandesh Siddaram, National Awardee, Best Mentor, with his awards" onerror="this.src='sandesh.jpg'"></figure>
+  <div>
+   <h2>Sandesh Siddaram</h2>
+   <p class="lead">I have sat on the hiring side of the table for 24 years. Since 2016 I have also run free WhatsApp job groups for job seekers. I know why good people don't get the call, and I know it can be fixed.</p>
+   <div class="facts"><span><b>24+ yrs</b> senior leadership, 10 companies, 7 industries</span><span><b>Since 2016</b> free WhatsApp job groups</span><span><b>97K</b> LinkedIn followers</span><span><b>90M+</b> LinkedIn impressions</span><span><b>3</b> national performance awards</span><span><b>Author</b> Crafted by 40</span></div>
+   <p>I have hired and built teams at every level, and I have read a lot of resumes and sat in a lot of interviews. Most rejections I saw had nothing to do with skill. The resume didn't show the person's real value, nobody inside knew them, or the interview story wasn't clear.</p>
+   <p>That is what this tool, the community and the clinics are for. The basics are free here. For your exact case, talk to me.</p>
+   <div class="row"><a class="btn" data-link="linkedin" href="#">Follow me on LinkedIn</a><a class="btn alt" data-link="community" href="#">Join the free community</a></div>
+  </div>
+ </div>
+ <div class="card book" id="book">
+  <div class="cover2"><img src="book.jpg" alt="Crafted by 40! Art of My Life, book and e-book by Sandesh Siddaram"></div>
+  <div>
+   <span class="pill gold">My book</span>
+   <h2>Crafted by 40! Art of My Life</h2>
+   <p class="lead">What if 40 years of real life lessons could help you move faster in your own career?</p>
+   <p>I wrote this book from my own life. The failures, the restarts, the growth and the lessons I learnt the hard way, from the shop floor to the boardroom.</p>
+   <p><b>What you get in it:</b></p>
+   <ul class="ticks">
+    <li>40 practical lessons from 40 years of real experiences</li>
+    <li>What I learnt about growth, leadership and mindset at work</li>
+    <li>Real stories that make you stop, think and act</li>
+    <li>A simple way to "Right Click &amp; Refresh" your career and your life</li>
+   </ul>
+   <p>It is for you if you are stuck in your job search, starting your first job, changing careers, or getting ready to lead a team.</p>
+   <p class="muted small">By Sandesh Siddaram, Valuepreneur. A conversation between my past and your future.</p>
+   <div class="row" id="book-btns"><a class="btn" data-link="book" href="#">Buy the book</a></div>
+   <div data-intl-slot="Crafted by 40 book"></div>
+  </div>
+ </div>
+</section>
+
+<section class="view" id="v-help">
+ <h2>Help and questions</h2>
+ <div class="card">
+  <details><summary>Is this really free?</summary><p>Yes. Everything here is free. The AI parts use your own Claude account, so they cost you nothing extra beyond your Claude plan. If it helped you, you can pay any amount you like, or share it with 5 people. Both keep these tools free for the next person.</p></details>
+  <details><summary>What is the difference between the free call, the clinic and the private call?</summary><p>The free community discussion call is an open weekly call for everyone, for questions and conversation. The 5-person Career Clinic (₹999, 60 minutes) is structured: Sandesh studies each person's resume and problem before the call and solves each case on the call. The private call (₹1,999, 20 minutes) is just you and Sandesh, for one focused or confidential question.</p></details>
+  <details><summary>I am outside India. How do I pay?</summary><p>Our payment pages take Indian UPI and Indian cards only for now. If you are outside India, WhatsApp Sandesh on +91 83174 10045 and he will share another way to pay. Everything free in this tool works the same for you, in every country.</p><p><a class="btn alt" data-intl="Career Clinic, private call or book" href="#" target="_blank" rel="noopener">WhatsApp Sandesh</a></p></details>
+  <details><summary>I paid. What happens next?</summary><p><b>Career Clinic:</b> after paying you go to a short form. Fill it so Sandesh can study your case. The call link comes on WhatsApp one day before. <b>Private call:</b> after paying you go to the calendar. Pick your slot and enter your Razorpay payment ID. <b>Book:</b> details come to the email and phone you gave. Any problem, WhatsApp +91 83174 10045.</p></details>
+  <details><summary>The AI buttons do nothing or show an error</summary><p>Open this page inside Claude and make sure you are signed in. The first time, Claude asks your permission. Click the button again and choose Allow. If you said no by mistake, reload the page and try again.</p></details>
+  <details><summary>My resume upload didn't read properly</summary><p>Some PDFs are scanned images, so there is no text to read. Open your resume, copy all the text and paste it in the box instead. Word (.docx) files usually read cleanly.</p></details>
+  <details><summary>It says I hit a limit</summary><p>Every Claude plan has usage limits. On the free plan they come fast. Wait a few hours, or use the Quick buttons, which use less. Claude Pro gives much more room and better answers.</p></details>
+  <details><summary>Where is my data stored?</summary><p>Your answers, resume text and plan ticks are saved only in this browser on this device. Nobody else sees them, including Sandesh. AI requests go to Claude under your own account.</p></details>
+  <details><summary>Can I trust the market numbers?</summary><p>Every number shows its source and date. Click the source to check it. Where we don't have a verified number for your country, we say so instead of guessing.</p></details>
+  <details><summary>Does this guarantee a job?</summary><p>No. Nobody can honestly promise that. This shows you what is broken and gives you a clear plan. The work is yours.</p></details>
+  <details><summary>Start again</summary><p>This clears your answers, resume, plan ticks and chat from this browser.</p><button class="btn alt" id="reset">Clear everything and start again</button></details>
+ </div>
+ <div class="card">
+  <h3>Coming next, free for community members</h3>
+  <p class="muted small">A new free tool unlocks every week inside the LinkedMaster community.</p>
+  <div class="soon"><div><b>Learning library</b><span>Videos, guides and PDFs</span></div><div><b>People finder</b><span>Find the right people to network with</span></div><div><b>LinkedIn profile review</b><span>Upload your profile PDF, get a score</span></div><div><b>Interview prep</b><span>Questions, answers and practice</span></div></div>
+  <p style="margin-top:14px"><a class="btn" data-link="community" href="#">Join the free community</a></p>
+ </div>
+ <div class="card">
+  <h3>Who built this</h3>
+  <p>Sandesh Siddaram, Bengaluru. 24+ years in senior leadership across 10 companies and 7 industries, hiring and building teams at every level. Running free job groups for job seekers since 2016. 97K followers on LinkedIn, 90M+ impressions.</p>
+  <p>I get calls for job help every day and I can't answer all of them. Most of the problems are the same few, and they can be fixed. So I built this and made it free for everyone.</p>
+  <p class="muted small">Built with Claude by Anthropic. Your AI answers use your own Claude account.</p>
+ </div>
+</section>
+</main>
+
+<div class="cta">
+ <div class="wrap">
+  <h2>Want more help?</h2>
+  <div class="grid4">
+   <div class="card"><h3>Free career community</h3><p>A free discussion call with Sandesh every week, new free tools every week, and people on the same journey.</p><a class="btn" data-link="community" href="#">Join free</a></div>
+   <div class="card"><h3>5-person Career Clinic</h3><p>60 minutes, 5 people. Sandesh studies each case before the call and solves it with you. ₹999.</p><a class="btn alt" data-link="group" href="#">Book a seat</a></div>
+   <div class="card"><h3>Private 20-min call</h3><p>Just you and Sandesh, for one focused or confidential question. ₹1,999.</p><a class="btn alt" data-link="call" href="#">Book a call</a></div>
+   <div class="card"><h3>Pay what it's worth</h3><p>If this helped you, pay any amount you like. It keeps these tools free for the next person.</p><a class="btn alt" data-link="pay" href="#">Pay any amount</a></div>
+  </div>
+  <div data-intl-slot="Career Clinic, private call or support"></div>
+  <div class="bookstrip"><img src="book.jpg" alt="Crafted by 40 book"><div><b>My book: Crafted by 40! Art of My Life</b><span>40 real life lessons to help you move faster in your career.</span></div><a class="btn" data-link="book" href="#">Buy the book</a><a class="lk" href="#about">Read more</a></div>
+ </div>
+</div>
+<footer><div class="wrap">LinkedMaster Career Copilot · v2 · by Sandesh Siddaram · linkedmaster.com · WhatsApp +91 83174 10045 · Market numbers checked 27 Nov 2026</div></footer>
+<div id="toast" role="status"></div>
+<div id="modal" hidden><div class="box" role="dialog" aria-modal="true" aria-labelledby="m-h">
+ <div class="heart">Free. Always.</div>
+ <h3 id="m-h" style="margin-top:10px">Your resume is ready. Want to help the next job seeker?</h3>
+ <p class="muted">Many people pay a resume writer for this. Here it's free, and it stays free. If it helped you, pay any amount you like. Even a small amount keeps these tools free and helps Sandesh build more of them.</p>
+ <div class="col" id="m-main"><a class="btn" id="m-pay" href="#" target="_blank" rel="noopener">Yes, I'll pay any amount</a><button class="btn teal" id="m-share">I'll share it with 5 people instead</button><button class="btn alt" id="m-free">Continue for free</button></div>
+ <div id="m-sh" hidden><p><b>Thank you.</b> Send this to 5 people who are looking for a job. That is worth as much to Sandesh as any payment.</p><div class="row"><a class="btn teal" id="m-wa" href="#" target="_blank" rel="noopener">Share on WhatsApp</a><button class="btn alt" id="m-cp">Copy message</button></div><button class="btn" id="m-did" style="margin-top:10px;width:100%">Done, I've shared it</button></div>
+ <div id="m-ty" hidden><p class="heart" style="font-size:24px">You've done your part.</p><p>Sharing with 5 people is as good as paying. You just helped someone find this. Thank you. Your download is starting.</p></div>
+ <div data-intl-slot="Support payment (pay any amount)"></div>
+ <p class="small muted" style="margin-top:12px;margin-bottom:0">Whatever you choose, your download starts.</p>
+</div></div>
+
+<script>
+{
+/* ---- Sandesh: paste links here ---- */
+const LINKS={community:'https://forms.gle/LbSuwvfrBhT4eaTR7',
+ communityRef:'https://docs.google.com/forms/d/e/1FAIpQLSfpq-HRD7zQZf9Q0iPUocWJ-AqH9Npw7_CK-bIx3Ou8zpgBVQ/viewform?usp=pp_url&entry.2063175124=REFCODE',
+ call:'https://rzp.io/rzp/98vQfTn',   /* Razorpay page: private 20-min call, Rs 1,999 */
+ group:'https://rzp.io/rzp/zsDw9mc',  /* Razorpay page: 5-person Career Clinic, Rs 999 */
+ pay:'https://rzp.io/rzp/7BVPzsp',    /* Razorpay page: pay any amount */
+ book:'https://rzp.io/rzp/Hr75phT',   /* Razorpay page: Crafted by 40 book */
+ intl:'',   /* optional: PayPal / Wise link for people outside India. Empty = WhatsApp Sandesh */
+ linkedin:'https://www.linkedin.com/in/sandeshsiddaramanna',
+ bookAmazon:'',bookNP:'',bookEbook:'',
+ feedback:'', /* Google Form prefill URL for the suggestion box (optional) */
+ championForm:'' /* Google Form prefill URL with NAME, PHONE, EMAIL, REFCODE placeholders */};
+/* Hall of Champions: add one line per certificate issued, newest first */
+const HALL=[ /* {id:'LM-W49-01',name:'Full Name',award:'Champion of the Week',period:'Week of 30 Nov 2026',count:12} */ ];
+const ART='https://claude.ai/artifact/Wu3fFQ1ithNBHcQuXpaJci';
+const WA='918317410045';
+const KEY='lm_jobcheck_v1';
+let S=null;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!S||typeof S!=='object'||!S.p)S={p:{},a:{},done:{},chat:[]};
+if(!S.tg)S.tg={};
+if(!S.ref)S.ref=Math.random().toString(36).slice(2,8);
+{const h=location.hash.slice(1);if(/^ref-[a-z0-9]{4,10}$/.test(h)){if(!S.refBy&&h.slice(4)!==S.ref)S.refBy=h.slice(4);try{history.replaceState(null,'','#check')}catch(e){}}}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),3200)};
+const okUrl=u=>/^https:\/\//.test(u||'');
+const lnk=k=>okUrl(LINKS[k])?' href="'+esc(LINKS[k])+'" target="_blank" rel="noopener"':' href="#" data-soon="1"';
+function bindLinks(root){(root||document).querySelectorAll('a[data-link]').forEach(a=>{const u=LINKS[a.dataset.link];if(okUrl(u)){a.href=u;a.target='_blank';a.rel='noopener';a.removeAttribute('data-soon')}else{a.href='#';a.dataset.soon='1'}})}
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-soon]');if(a){e.preventDefault();toast('This link is coming soon. WhatsApp +91 83174 10045 meanwhile.')}});
+function ctaBox(h,p){return '<div class="cta-in"><div><h3>'+esc(h)+'</h3><p>'+esc(p)+'</p><p class="cta-sub">AI gives you the basics. The best results come when an experienced person looks at your exact case.</p></div><div class="ctab"><a class="btn" data-link="group"'+lnk('group')+'>5-person Career Clinic · ₹999</a><a class="btn alt" data-link="call"'+lnk('call')+'>Private 20-min call · ₹1,999</a><a class="lk" href="#about">How these work</a></div>'+intlNote('Career Clinic or private call')+'</div>'}
+/* ---------- Outside India: Razorpay takes Indian UPI/cards only ---------- */
+const abroad=()=>ctry()!=='IN';
+function intlUrl(what){if(okUrl(LINKS.intl))return LINKS.intl;return 'https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Sandesh, I am outside India'+(abroad()&&ctry()!=='OT'?' ('+C[ctry()]+')':'')+'. I want to pay for: '+what+'. Please share a way to pay.')}
+function intlNote(what){return '<p class="intl'+(abroad()?' hi':'')+'">Outside India? Our payment page takes Indian UPI and cards only for now. <a href="'+esc(intlUrl(what))+'" target="_blank" rel="noopener" data-intl="'+esc(what)+'">'+(okUrl(LINKS.intl)?'Pay from abroad here':'WhatsApp Sandesh for another way to pay')+'</a>.</p>'}
+function bindIntl(root){(root||document).querySelectorAll('[data-intl-slot]').forEach(el=>{el.innerHTML=intlNote(el.dataset.intlSlot)});(root||document).querySelectorAll('a[data-intl]').forEach(a=>{a.href=intlUrl(a.dataset.intl)})}
+
+
+const C={IN:'India',US:'United States',UK:'United Kingdom',AE:'UAE',SG:'Singapore',CA:'Canada',AU:'Australia',DE:'Germany',OT:'Other country'};
+const FN=['Operations / Manufacturing','Supply chain / Purchase','Quality','Engineering / R&D','IT / Software','Data / Analytics','Sales / Business development','Marketing','Finance / Accounts','HR','Project management','Healthcare / Pharma','Customer service','Other'];
+const WK=['Less than 1 month','1 to 3 months','3 to 6 months','More than 6 months','Not started yet'];
+const LV={x:'Leader (Director, VP, CXO)',s:'Senior (12+ years, manager and above)',m:'Mid (5 to 12 years)',j:'Junior (0 to 5 years)'};
+const ST={lo:'Laid off or between jobs',np:'On notice, or my company is not safe',ch:'Employed, want to change',fr:'Fresher, looking for my first job'};
+const AR={R:'Resume',L:'LinkedIn visibility',N:'Network and referrals',M:'Search method',I:'Interview and offer'};
+
+const Q=[
+{id:'r1',a:'R',q:'When did you last change your resume for a specific job?',o:[['Never. One resume for every job',0],['Sometimes',2],['For every important job',4]]},
+{id:'r2',a:'R',q:'Do your resume points have numbers? (money, %, team size, time saved)',fq:'Does your resume show results with numbers? (marks, project results, users, time saved)',o:[['Hardly any',0],['Some do',2],['Most points do',4]]},
+{id:'r3',a:'R',q:'Can someone tell in 7 seconds what job you want, just from the top of your resume?',o:[['No',0],['Not sure',1],['Yes, clearly',4]]},
+{id:'l1',a:'L',q:'Your LinkedIn headline says...',o:[['Only my current title and company',1],['"Open to work" or "Seeking opportunities"',0],['The role I want, my skills and one proof',4],['I don\'t really use LinkedIn',0]]},
+{id:'l2',a:'L',q:'How often do you post or comment on LinkedIn?',o:[['Never',0],['About once a month',1],['Every week',3],['A few times a week',4]]},
+{id:'l3',a:'L',q:'How many recruiters contacted you in the last 30 days?',o:[['None',0],['1 or 2',2],['3 or more',4]]},
+{id:'n1',a:'N',q:'In the last 2 weeks, how many people did you personally message about your search?',o:[['None',0],['1 to 5',2],['6 to 15',3],['More than 15',4]]},
+{id:'n2',a:'N',q:'Have you told your ex-bosses and ex-colleagues that you are looking?',fq:'Have you told your college seniors, teachers and internship mentors that you are looking?',o:[['No',0],['A few of them',2],['Yes, most of them',4]]},
+{id:'n3',a:'N',q:'How many of your interviews came through a referral or a contact?',o:[['None',0],['One',2],['More than one',4]]},
+{id:'m1',a:'M',q:'How do you mostly apply?',o:[['Easy Apply and job portals, lots of them',0],['A mix of portals and contacts',2],['A target list, with a contact inside each company',4]]},
+{id:'m2',a:'M',q:'Do you have a written list of target companies?',o:[['No',0],['It\'s in my head',1],['Yes, 20 or more companies',4]]},
+{id:'m3',a:'M',q:'What happens after you apply?',o:[['I apply a lot and hear almost nothing',0],['I apply a little and hear a little',1],['About 1 in 10 or more get a reply',4]]},
+{id:'i1',a:'I',q:'Can you tell 5 achievement stories with numbers, each in under 2 minutes?',fq:'Can you explain 5 of your projects or wins clearly, each in under 2 minutes?',o:[['No',0],['2 or 3 of them',2],['Yes, and I have practised',4]]},
+{id:'i2',a:'I',q:'Do you know your market salary range for the role you want?',o:[['No',0],['A rough idea',2],['Yes, from real data',4]]},
+{id:'i3',a:'I',q:'How did your recent interviews go?',o:[['No interviews yet',2],['Rejected after the first round',1],['Reached final round, no offer',2],['Got offers',4]]}
+];
+
+const FIX={
+r1:{t:'One resume for every job',w:'Recruiters and screening software match your resume to the words in the job post. A general resume matches nothing well.',f:'Keep one master resume. For each important job, change the top summary and 3 to 5 points to use the job post\'s own words. About 15 minutes a job.'},
+r2:{t:'Your resume has no numbers',w:'Without numbers, every point reads like a job description. Nobody can see how good you are.',f:'Add a number to 8 of your 10 main points: money, %, time, team size, customers, volume. The Resume tab rewrites them for you.',j:'Even small numbers count: projects finished, users served, hours saved, team size, deadlines met.',fr:'Use what you have: project results, marks, users of an app you built, events you ran, certifications finished.'},
+r3:{t:'Your target role is not clear at the top',w:'Recruiters give the first look only a few seconds. If the top of your resume doesn\'t say what you want, you lose them.',f:'First line under your name: the role you want, plus one line of proof. Example: Plant Head | 18 years | cut cost 12% across 2 plants.'},
+l1:{t:'Your LinkedIn headline is not working for you',w:'Recruiters search LinkedIn by words. Nobody searches for "seeking opportunities".',f:'Headline = role you want + 2 key skills + 1 proof. Use AI help > LinkedIn headline and About.'},
+l2:{t:'You are invisible on LinkedIn',w:'If you never post or comment, nobody outside your company knows what you do.',f:'Start small. 3 useful comments a day on posts by people at your target companies. One post a week about a problem you solved.',s:'At your level, people hire whom they remember. One post a week about a real problem you solved, with numbers, keeps you in their mind.',fr:'Post about your project or internship: what you built, what you learned. Recruiters do check freshers\' activity.'},
+l3:{t:'Recruiters are not finding you',w:'If recruiters don\'t contact you, your profile is not matching what they search for.',f:'Take the 10 most repeated words from 5 job posts you want. Put them in your headline, About and Skills. Set Open to Work to "recruiters only".'},
+n1:{t:'You are not talking to people',w:'Referrals turn into hires far more often than cold applications. Staying quiet is the most common mistake.',f:'Message 3 people a day. Ex-colleagues first. Ask for advice or one name. Don\'t ask for a job in the first message.',s:'Message 2 ex-bosses and 3 peers every week. Senior roles move through people who have seen your work.',fr:'Message 3 college seniors a day who work at companies you like. Ask how they got in. Most will reply.'},
+n2:{t:'Your old network doesn\'t know you are looking',w:'The people most likely to refer you are the ones who worked with you. They can\'t help if they don\'t know.',f:'Send a short personal note to your top 30 ex-colleagues and ex-bosses. Say the role you want and the cities. If your search is confidential, tell them one to one, never in a public post.',fr:'Tell your teachers, placement cell, internship mentors and 20 seniors exactly what role you want. They hear about openings first.'},
+n3:{t:'No interviews through referrals',w:'Interviews only from portals means you compete with hundreds of applicants for each role.',f:'For every job you apply to, find one person inside the company and send a short note.'},
+m1:{t:'Mass applying with Easy Apply',w:'LinkedIn gets about 11,000 applications every minute. Mass applying puts you in the biggest pile.',f:'Cut the volume. Apply to 10 good-fit roles a week, each with a tailored resume and one contact inside.',j:'At junior level, volume still helps. But tailor at least the top summary for each job, and add a contact where you can.',fr:'Apply widely, but tailor the top of your resume for each role type, and add off-campus drives and referrals.'},
+m2:{t:'No list of target companies',w:'Without a list, you only react to whatever job posts appear. You can\'t plan your outreach.',f:'Write 30 target companies today: 10 dream, 10 realistic, 10 safe. Find 2 people in each.'},
+m3:{t:'Applying a lot, hearing almost nothing',w:'A low reply rate means the problem is your resume, your target or your channel. More applications won\'t fix it.',f:'Stop applying for 3 days. Check 5 jobs that didn\'t reply against your resume. Are their words in your top third? Are you applying one level too high or too low?'},
+i1:{t:'No ready achievement stories',w:'Interviews are won on clear stories with results. Without practice, people ramble.',f:'Write 5 stories: the problem, what you did, the result with a number. Practise each out loud in under 2 minutes.'},
+i2:{t:'You don\'t know your market number',w:'Without data you either ask too little or price yourself out. Both cost you.',f:'Check 2 or 3 salary sources for your role and city (see the Market tab). Write your range and your walk-away number before any call.',fr:'Know the typical fresher package for your field from 3 sources, so you can answer calmly when asked.'},
+i3:[{t:'No interviews yet',w:'No interviews means the problem is before the interview: resume, visibility or channel.',f:'Fix your top 2 weak areas first. Interviews follow.'},
+ {t:'Losing in the first round',w:'First rounds test fit and clarity. Usually the "tell me about yourself" answer is weak, or there is no proof.',f:'Make a 60-second answer: who you are, 2 proofs with numbers, what you want next. Record it on your phone and listen.'},
+ {t:'Reaching the final round, no offer',w:'At the last round they compare you with 1 or 2 others. Small gaps decide it: fit, salary, or a weak close.',f:'Ask for feedback after every final round. Prepare a short 30-60-90 day plan for the role. Check if your salary ask is the issue.'},
+ null]
+};
+const getFix=(q,i)=>{const F=FIX[q.id];return Array.isArray(F)?F[i]:F};
+const isFr=()=>S.p.s==='fr';
+const lv=()=>S.p.l||'m';
+const lvk=()=>isFr()?'j':lv()==='j'?'j':lv()==='m'?'m':'s';
+function pick(v){if(v==null||typeof v==='string')return v||'';if(isFr()&&v.fr!=null)return v.fr;const l=lv();if(v[l]!=null)return v[l];if(l==='x'&&v.s!=null)return v.s;if(isFr()&&v.j!=null)return v.j;return v.d||v.m||''}
+const qtext=q=>isFr()&&q.fq?q.fq:q.q;
+const ctry=()=>S.p.c||'IN';
+const answered=()=>Q.filter(q=>S.a[q.id]!=null).length;
+const complete=()=>answered()===Q.length&&S.p.l&&S.p.s;
+function calc(){const ar={};for(const k in AR)ar[k]=0;Q.forEach(q=>{const i=S.a[q.id];if(i!=null)ar[q.a]+=q.o[i][1]});
+ const sc={};let tot=0;for(const k in ar){sc[k]=Math.round(ar[k]/12*20);tot+=sc[k]}return{sc,tot}}
+function pains(){const L=Q.map(q=>({q,i:S.a[q.id],p:q.o[S.a[q.id]][1]})).filter(x=>x.p<4&&getFix(x.q,x.i));
+ L.sort((a,b)=>a.p-b.p);const out=[],used=new Set();
+ for(const x of L){if(out.length<3&&!used.has(x.q.a)){out.push(x);used.add(x.q.a)}}
+ for(const x of L){if(out.length<3&&!out.includes(x))out.push(x)}return out}
+function fixText(x){const F=getFix(x.q,x.i);const k=lvk();let f=F.f;if(isFr()&&F.fr)f=F.fr;else if(k!=='m'&&F[k])f=F[k];return{t:F.t,w:F.w,f}}
+function verdict(t){return t<40?'Your search is broken in a few places. The good news: these are fixable, and quickly.':t<60?'Your search works, but it is leaking. Fix the weak spots below and the replies will come.':t<80?'A good base. A few fixes will make it faster.':'A strong search. Now focus on turning interviews into offers.'}
+
+/* ---------- Market data (checked 27 Nov 2026) ---------- */
+const GF=[
+{n:'53%',t:'of job seekers were ghosted by an employer in the past year. A three-year high.',s:'Criteria Corp 2026 Candidate Experience Report, 2,500+ job seekers worldwide, via Fortune, Mar 2026',u:'https://fortune.com/2026/03/20/job-seekers-arent-imagining-things-candidates-ghosted-by-employers-hit-three-year-high/'},
+{n:'11,000',t:'applications sent on LinkedIn every minute, up more than 45% in a year.',s:'LinkedIn data reported by Korn Ferry, 2025',u:'https://www.kornferry.com/insights/this-week-in-leadership/the-application-avalanche'},
+{n:'30%',t:'more applications sent by job seekers than before the pandemic, says LinkedIn\'s CEO.',s:'Fortune, 30 Sep 2026',u:'https://fortune.com/2026/09/30/linkedin-ceo-dan-shapero-says-job-seekers-sending-out-30-more-applications-pre-pandemic-harder-know-who-can-do-job/'},
+{n:'7.4 sec',t:'average first look a recruiter gives a resume in an eye-tracking study.',s:'Ladders Eye-Tracking Study, 2018',u:'https://csuglobal.edu/sites/default/files/blog-files/theladders-eyetracking-studyc2.pdf'},
+{n:'1 in 10',t:'referrals become a hire. Job boards often need 50 to 60 applicants for one hire.',s:'ERIN study of enterprise employers, via SHRM',u:'https://www.shrm.org/mena/topics-tools/news/talent-acquisition/majority-of-employee-referrals-made-during-work-hours'},
+{n:'65%',t:'of people say finding a job has become harder. 66% of recruiters say good talent is harder to find. Both sides are stuck.',s:'LinkedIn research, Jan 2026',u:'https://news.linkedin.com/2026/LinkedIn-Research-Talent-2026'}];
+const CF={
+IN:[{n:'+14%',t:'white-collar hiring in October 2026 vs last year. Auto +36%, AI/ML +32%, GCCs +18%. Part of this is a weak festive base last October.',s:'Naukri JobSpeak, Oct 2026',u:'https://www.staffingindustry.com/news/global-daily-news/indias-white-collar-hiring-jumps-14-in-october-auto-sector-leads'},
+ {n:'2x',t:'applicants per open role in India since early 2022. More than doubled.',s:'LinkedIn India research, Jan 2026',u:'https://education21.in/linkedin-research-76-say-job-search-has-become-tougher-citing-competition-uncertainty-about-role-fit-and-skills-gaps/'},
+ {n:'84%',t:'of Indian professionals feel unprepared to find a job in 2026. 76% say it got harder in the last year.',s:'LinkedIn India research, Jan 2026',u:'https://www.deccanchronicle.com/news/84-of-professionals-in-india-feel-unprepared-to-find-a-job-in-2026-linkedin-1929149'},
+ {n:'74%',t:'of Indian recruiters say qualified people are harder to find. The gap is in how candidates show up, not only in jobs.',s:'LinkedIn India research, Jan 2026',u:'https://www.deccanchronicle.com/news/84-of-professionals-in-india-feel-unprepared-to-find-a-job-in-2026-linkedin-1929149'}],
+US:[{n:'11.1 wks',t:'median time unemployed people had been looking for work (Feb 2026).',s:'US Bureau of Labor Statistics, via FRED',u:'https://fred.stlouisfed.org/series/UEMPMED'},
+ {n:'1.8M',t:'people unemployed for 27 weeks or longer in July 2026.',s:'US Bureau of Labor Statistics, Aug 2026',u:'https://www.bls.gov/opub/ted/2026/1-8-million-people-had-been-unemployed-27-weeks-or-longer-in-july-2026.htm'},
+ {n:'52%',t:'of US job seekers said they were ghosted during the interview process.',s:'Greenhouse survey, via Axios, Sep 2024',u:'https://www.axios.com/2024/09/24/greenhouse-job-ghosting-hiring-rejection-email'}],
+UK:[{n:'2.5',t:'unemployed people for every job vacancy (May to July 2026).',s:'Office for National Statistics, Sep 2026',u:'https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/september2026'},
+ {n:'702,000',t:'vacancies in June to August 2026, down 8,000 on the quarter.',s:'Office for National Statistics, Sep 2026',u:'https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/jobsandvacanciesintheuk/september2026'},
+ {n:'57%',t:'of UK workers said they were ghosted by an employer after an interview.',s:'Greenhouse UK survey, via HR Dive',u:'https://www.hrdive.com/news/job-candidates-say-theyve-been-ghosted/653597/'}]};
+const PORT={IN:'Naukri (most recruiters for non-IT roles still search here), LinkedIn, iimjobs (management roles), Instahyre, Foundit, company career pages. Also register with 5 to 10 search firms that hire for your function.',
+US:'LinkedIn, Indeed, company career pages, Glassdoor, Wellfound (startups), Dice (tech), your professional association job boards.',
+UK:'LinkedIn, Indeed, Reed, Totaljobs, CV-Library, Guardian Jobs, specialist recruitment agencies.',
+AE:'LinkedIn, Bayt, Naukrigulf, GulfTalent, Indeed, and recruitment agencies for your sector.',
+SG:'MyCareersFuture, JobStreet, LinkedIn, Indeed, eFinancialCareers (finance).',
+CA:'Job Bank, Indeed, LinkedIn, Workopolis, Eluta.',AU:'Seek, LinkedIn, Indeed, Jora, APSJobs (government).',
+DE:'StepStone, LinkedIn, XING, Indeed, Bundesagentur für Arbeit job portal.',OT:'LinkedIn, Indeed, the biggest local job portal, company career pages and local recruitment agencies.'};
+const NORM={IN:'Mid level: 2 pages. Senior: up to 3. No photo needed. Mention notice period and current city. Recruiters usually ask current and expected CTC on the first call, so know both.',
+US:'1 page for junior, 2 pages max for senior. No photo, no date of birth, no marital status. Start each point with a result.',
+UK:'Called a CV. 2 pages. No photo. A short personal profile at the top.',
+AE:'2 pages. Photo, nationality and visa status are common. Say clearly when you can join.',
+SG:'2 pages. Mention your work pass status if you are not a citizen or PR.',
+CA:'2 pages. No photo. Show local experience if you have it.',AU:'2 to 3 pages. No photo. Clear dates and results.',
+DE:'Called Lebenslauf. Photo is common but optional. Clean timeline with no unexplained gaps. A cover letter is often expected.',
+OT:'Keep it to 2 pages. Check local rules on photo and personal details.'};
+const SAL={IN:'AmbitionBox, Naukri salary insights, Glassdoor India, and ask every recruiter for the band of the role.',
+US:'BLS Occupational Employment and Wage Statistics, Glassdoor, Payscale, Levels.fyi (tech).',UK:'ONS earnings data, Glassdoor UK, Reed salary checker, agency salary guides.',
+OT:'Glassdoor, LinkedIn salary data, agency salary guides (Michael Page, Hays, Robert Walters), and ask every recruiter for the band.'};
+const LVN={j:'At your level, companies hire for potential and basics. A clean resume, a few clear projects and steady applications work. Your edge: be specific about the role you want.',
+m:'At your level, proof beats experience years. Recruiters look for 2 or 3 results with numbers that match their problem. Referrals start to matter a lot.',
+s:'At senior level, many roles move through referrals, ex-bosses and search firms before they are posted. Your job is to be findable and remembered by the right 50 people.'};
+
+
+LVN.x='At your level, most roles are never posted. They move through search firms, boards, investors and people who have worked with you. Your job is to be known by the right 50 people for the business results you deliver.';
+LVN.fr='As a fresher, companies hire for basics, attitude and proof that you can learn. A clean 1-page resume, 2 or 3 real projects, and many applications with some referrals work best.';
+
+/* ---------- Plan v2 ---------- */
+const EX={x:'COO / Business Head, auto components, Pune or Chennai',s:'Plant Head, precision engineering, Bengaluru',m:'Senior Product Manager, B2B SaaS, Bengaluru or remote',j:'Data Analyst, fintech, Hyderabad',fr:'Graduate Engineer Trainee, mechanical, any city in South India'};
+const TGT={ // [messages, referrals asked, applications] per week
+ x:[[10,20,20,15],[0,3,5,5],[0,3,5,5]],s:[[10,20,20,15],[0,3,5,5],[0,5,8,8]],m:[[15,25,25,20],[0,3,5,5],[5,10,12,12]],j:[[15,25,30,25],[0,2,4,4],[10,20,25,25]]};
+const TGN=['Personal messages sent','Referrals asked','Applications (each with an insider note)'];
+const tgt=()=>TGT[isFr()?'j':lv()]||TGT.m;
+const PLAN=[
+{h:'Week 1. Fix your base',goal:'By Sunday, anyone can tell in 7 seconds what job you want and why you.',
+ note:'In 24 years of hiring, the most common problem I saw was not skill. It was people who could not say clearly what they want and what they have done. Fix this week first. Everything after depends on it.',
+ t:[
+ {k:'role',t:'Write your target role in one line',h:'Role + industry + city. Say it out loud. If it takes more than one breath, it is too broad. Example: {EX}.',tm:'30 min',d:'One line you will use everywhere: resume, LinkedIn, every message.'},
+ {k:'proof',t:'Build your proof bank of 10 wins',h:{x:'List 10 business results: revenue grown, EBITDA or margin moved, costs cut, turnarounds, plants or teams built, deals closed. Each with the number, the time taken and the size of the business.',s:'List 10 results: cost saved, output or delivery improved, quality fixed, teams built, projects delivered. Each with a number and how long it took.',m:'List 10 results from your last 2 jobs: projects shipped, revenue or savings, time cut, customers handled. Each with a number.',j:'List 10 things you did well: projects, tools you used, deadlines met, problems fixed. Even small numbers count.',fr:'List 10 proofs: final-year project, internships, certifications, competitions, college roles, freelance work. What you did and what came out of it.'},tm:'90 min',d:'10 wins written, at least 8 with a number. This list feeds your resume, LinkedIn and interview answers.'},
+ {k:'resume',t:'Rebuild your master resume',h:{d:'Use the Resume tab: upload your resume, get the review, then rewrite it. The top third must show your target role, a 3-line summary and your 3 best wins. Keep it to 2 pages.',x:'Use the Resume tab: upload, review, rewrite. Lead with business scale: P&L size, team size, sites, geographies. 2 pages, 3 at most.',j:'Use the Resume tab: upload, review, rewrite. Target role and best wins at the top. 1 page, 2 at most.',fr:'Use the Resume tab. 1 page. Education, projects and internships first, then skills and certifications.'},tm:'2 hours',d:'One master resume. For each good job you only change the top summary and 3 to 5 points.'},
+ {k:'head',t:'Make your LinkedIn findable',h:{d:'Open 5 job posts for your target role. Note the 10 words that repeat. Put them in your headline, About and top skills. Headline = target role | 2 key skills | 1 proof. Set Open to Work to recruiters only.',fr:'Open 5 fresher job posts in your field. Note the 10 words that repeat. Put them in your headline, About and skills. Turn on the green Open to Work banner; for freshers it helps.'},tm:'60 min',d:'Search your target role on LinkedIn. Your profile uses the same words as the job posts.'},
+ {k:'list',t:'Write your target list',h:{x:'25 companies where your scale fits, plus 10 executive search firms that hire for your function. Note who owns the decision in each: CEO, promoter or board.',s:'25 companies (1/3 dream, 1/3 realistic, 1/3 safe), plus 8 search firms or agencies for your function.',m:'30 companies: 1/3 dream, 1/3 realistic, 1/3 safe. Find 2 people in each.',j:'40 companies that hire your role at your level. Find 2 people in each.',fr:'40 companies that hire freshers in your field. Note their campus and off-campus drive pages, and 2 alumni working there.'},tm:'60 min',d:'The list is in your tracker sheet, with 2 names against each company.'},
+ {k:'salary',t:'Know your number',h:{d:'Check 2 or 3 salary sources for your role and city (see the Market tab). Write 3 numbers: your ask, your target and your walk-away.',fr:'Check the fresher package for your field from 3 sources. Know the usual range so you can answer calmly.'},tm:'30 min',d:'Your numbers are written down before any recruiter call.'}]},
+{h:'Week 2. Open your network',goal:'By Sunday, the people who know your work also know exactly what you want.',
+ note:'Most good hires I have made came through someone who knew the person. Your network is not your contact list. It is the people who have seen your work. Start with them.',
+ t:[
+ {k:'net50',t:'List 50 people who have seen your work',h:{x:'Ex-bosses, ex-CEOs, board members, investors, big customers, MDs of key vendors, and search consultants you know.',d:'Ex-bosses, ex-colleagues, batchmates, customers, vendors and people you trained.',j:'Ex-colleagues, team leads, batchmates, college seniors and internship mentors.',fr:'College seniors at your target companies, professors, internship mentors, alumni groups and family contacts in your field.'},tm:'60 min',d:'50 names in your tracker sheet.'},
+ {k:'msg',t:'Send {M} personal messages',h:'One to one, never a group blast. 4 lines: how you know them, the role you want in one line, one small ask (advice, 15 minutes, or one name). Use AI help > Write a message.',tm:'30 min a day',d:'{M} sent. Every reply logged in the tracker.'},
+ {k:'rec',t:'Get on recruiters\' radar',h:{x:'Reach 5 executive search consultants. Send a one-page profile: scale, 3 results, the role and geography you want. Ask for a 20-minute call, not a job.',s:'Connect with 10 recruiters and 5 search firms for your function. Send a short note with your target role, city and notice period.',m:'Connect with 10 recruiters who hire for your function. Reply to every recruiter message within a day.',j:'Connect with 15 recruiters. Update your profile on the 3 main portals with your new resume.',fr:'Register for 5 off-campus drives and 2 fresher hiring platforms. Connect with HR people at your 40 companies.'},tm:'45 min',d:'Recruiters know your target role and when you can join.'},
+ {k:'visible',t:'Get seen, 15 minutes a day',h:{d:'3 useful comments a day on posts by people at your target companies. Add a point, a number or a question. "Great post" does nothing.',x:'3 useful comments a day on posts by leaders in your sector. Write one post this week on a real problem in your industry and how you would fix it.',s:'3 useful comments a day on posts by people at your target companies. One post this week about a problem you solved, with numbers.'},tm:'15 min a day',d:'People at your target companies start to recognise your name.'},
+ {k:'track',t:'Start your tracker',h:'Download the Excel plan on this page. Log every message, reply, application and interview. What you measure, you can fix.',tm:'15 min',d:'Tracker open and updated daily.'}]},
+{h:'Week 3. Apply through a door',goal:'Every application this week goes in with a person inside the company.',
+ note:'Cold applications are the slowest door. A short note to one person inside can move your resume from the pile to the shortlist. That is the whole difference this week.',
+ t:[
+ {k:'apply',t:'Send {A} applications, each with an insider note',h:{d:'For each job, change the top summary and 3 to 5 points to match the job post. Find one person inside: the hiring manager, a team member or an alumni. Send them a 3-line note the same day.',x:'At your level, skip portals where you can. Go to the CEO, promoter, or the search firm that holds the mandate. Each approach needs a short note on the problem you would solve for them.',fr:'Apply widely to fresher roles and drives. For your top 10, find an alumni inside and send a 3-line note.'},tm:'30 to 45 min each',d:'{A} applications sent, each with a named contact.'},
+ {k:'ref',t:'Ask {R} people for a referral',h:'Always for a specific job. Send the job link or ID, your resume, and 3 lines on why you fit. Make it easy for them to forward.',tm:'20 min each',d:'{R} referral requests sent.'},
+ {k:'dm',t:'Talk to 3 people who decide',h:{x:'3 conversations with CEOs, promoters or investors in your sector. Ask about their problems, not about jobs. Senior roles are often created around a person.',s:'3 direct conversations with hiring managers at target companies. Ask what is hard in their team right now.',m:'3 calls with people one level above your target role. Ask what they look for when they hire.',j:'3 calls with people 2 to 3 years ahead of you in the role you want. Ask how they got in.',fr:'3 calls with seniors 1 to 3 years into the job you want. Ask what they did in their final year that helped.'},tm:'30 min each',d:'3 conversations done, notes in the tracker.'},
+ {k:'post2',t:'Post twice about real work',h:{d:'Problem, what you did, the result with a number. Under 150 words. No "open to work" posts.',x:'One post with a clear view on where your industry is going, and one on a result you delivered.',fr:'Write about your project or internship: what you built, what you learned, one number.'},tm:'40 min',d:'2 posts live. Reply to every comment.'},
+ {k:'fup',t:'Follow up on day 5',h:'One polite follow-up on every message and application with no reply. Short, with one new line of value. Never two follow-ups in the same week.',tm:'15 min a day',d:'Nothing left without a follow-up.'}]},
+{h:'Week 4. Win the room',goal:'Walk into any interview with your stories, a 60-second answer and your number ready.',
+ note:'Final rounds are lost on small things: a rambling answer, no numbers, a weak close. Practise out loud. Reading answers in your head is not practice.',
+ t:[
+ {k:'story',t:'Write 5 to 7 STAR stories',h:{d:'Situation, task, action, result with a number. 2 minutes each. Cover a big win, a failure and what you learned, a conflict, leading people and a hard deadline.',x:'Situation, task, action, result. Add a turnaround, a board-level disagreement and building a leadership team.',fr:'Use your projects, internships, college events and team work. Situation, task, action, result.'},tm:'2 hours',d:'Stories written and timed under 2 minutes each.'},
+ {k:'tmay',t:'Build your 60-second "tell me about yourself"',h:'Who you are in one line, 2 proofs with numbers, why this role, what you want next. Record it on your phone, listen once, and cut anything that doesn\'t help.',tm:'45 min',d:'You can say it calmly without notes.'},
+ {k:'mock',t:'Do 2 mock interviews',h:{d:'With a friend in your field, or with AI help > Ask the expert > mock interview. Ask for honest feedback on clarity and proof.',x:'Do 2 mocks, and prepare a short 30-60-90 day plan for one target company. Leaders are judged on how they think, not only on what they did.'},tm:'1 hour each',d:'2 mocks done, 3 things to fix written down.'},
+ {k:'prep',t:'Prepare the hard questions',h:{d:'Why are you leaving? Why the gap? Expected salary? Notice period? Write 2 honest lines for each and practise them.',fr:'Why should we hire a fresher? Explain your project. Where do you see yourself in 3 years? Also practise aptitude tests if your field uses them.'},tm:'45 min',d:'Calm, short answers for each.'},
+ {k:'review',t:'Check your numbers, then take this check again',h:'Look at your tracker. Reply rate under 10%: fix your resume or your target. Replies but no interviews: fix LinkedIn and referrals. Interviews but no offers: fix your stories. Then take this check again and compare.',tm:'30 min',d:'You know exactly which part to fix next.'}]}];
+const MAP={r1:'resume',r2:'proof',r3:'role',l1:'head',l2:'visible',l3:'head',n1:'msg',n2:'net50',n3:'ref',m1:'apply',m2:'list',m3:'resume',i1:'story',i2:'salary',i3:'tmay'};
+const SIT={lo:{d:'3 to 4 hours a day, at a fixed time, like office hours.',x:'Write a 2-line honest answer to "why did you leave?". Practise it out loud until it sounds calm.'},
+np:{d:'1.5 to 2 hours a day. Speed matters, so do weeks 1 and 2 together.',x:'Find out if your notice can be bought out or shortened. Say clearly "I can join in X days" in every conversation.'},
+ch:{d:'45 minutes a day, 5 days a week. You have time, so use it to target better, not to apply more.',x:'Keep your search quiet. Open to Work for recruiters only, never the public banner.'},
+fr:{d:'2 to 3 hours a day, at fixed times, like a class timetable.',x:'Check off-campus drive pages every day. They fill fast.'}};
+function planWeeks(){const T=tgt();
+ const W=PLAN.map((w,wi)=>({h:w.h,goal:w.goal,note:w.note,t:w.t.map(o=>{const rep=s=>s.replace('{EX}',pick(EX)).replace(/\{M\}/g,T[0][wi]||T[0][1]).replace(/\{R\}/g,T[1][wi]||T[1][2]).replace(/\{A\}/g,T[2][wi]||T[2][2]);
+  return{k:o.k,id:o.k,t:rep(o.t),h:rep(pick(o.h)),tm:o.tm,d:rep(o.d),e:0}})}));
+ if(complete())pains().forEach(p=>{const key=MAP[p.q.id];W.forEach(w=>{const i=w.t.findIndex(t=>t.k===key);if(i>=0&&!w.t[i].e){const x=w.t.splice(i,1)[0];x.e=1;w.t.unshift(x)}})});
+ if(S.p.s&&SIT[S.p.s])W[0].t.push({k:'sit-'+S.p.s,id:'sit-'+S.p.s,t:'For your situation',h:SIT[S.p.s].x,tm:'15 min',d:'Done once, used in every conversation.',e:1});
+ return W}
+
+/* ---------- Libraries (loaded only when needed) ---------- */
+const libs={};
+function load(src){return libs[src]||(libs[src]=new Promise((res,rej)=>{const s=document.createElement('script');s.src=src;s.onload=res;s.onerror=()=>{delete libs[src];rej(new Error('Could not load '+src))};document.head.appendChild(s)}))}
+
+/* ---------- Render: check ---------- */
+function opt(arr,val){return arr.map(([v,l])=>'<option value="'+esc(v)+'"'+(v===val?' selected':'')+'>'+esc(l)+'</option>').join('')}
+function rQs(){let h='';
+ Object.keys(AR).forEach((a,ai)=>{h+='<div class="card"><div class="area-h"><h3>'+(ai+1)+'. '+esc(AR[a])+'</h3><span>3 questions</span></div>';
+  Q.filter(q=>q.a===a).forEach(q=>{h+='<div class="q" id="q-'+q.id+'"><div class="qt">'+esc(qtext(q))+'</div><div class="opts">'+q.o.map((o,i)=>'<button type="button" class="opt'+(S.a[q.id]===i?' on':'')+'" data-q="'+q.id+'" data-i="'+i+'">'+esc(o[0])+'</button>').join('')+'</div></div>'});
+  h+='</div>'});
+ $('#qs').innerHTML=h;prog()}
+function initCheck(){
+ if(!S.p.c)S.p.c='IN';if(!S.p.f)S.p.f=FN[0];if(S.p.w==null)S.p.w='1';
+ $('#p-c').innerHTML=opt(Object.entries(C),S.p.c);$('#p-f').innerHTML=opt(FN.map(f=>[f,f]),S.p.f);
+ $('#p-w').innerHTML=opt(WK.map((w,i)=>[String(i),w]),S.p.w);
+ $('#p-n').value=S.p.n||'';$('#p-r').value=S.p.r||'';$('#p-t').value=S.p.t||'';
+ $('#p-l').innerHTML=Object.entries(LV).map(([k,v])=>'<button type="button" class="opt'+(S.p.l===k?' on':'')+'" data-pk="l" data-v="'+k+'">'+esc(v)+'</button>').join('');
+ $('#p-s').innerHTML=Object.entries(ST).map(([k,v])=>'<button type="button" class="opt'+(S.p.s===k?' on':'')+'" data-pk="s" data-v="'+k+'">'+esc(v)+'</button>').join('');
+ rQs()}
+function prog(){const n=answered();$('#pbar').style.width=(n/Q.length*100)+'%';$('#ptxt').textContent=n+' of '+Q.length+' answered'}
+['n','r','t'].forEach(k=>$('#p-'+k).addEventListener('input',e=>{S.p[k]=e.target.value.trim();save()}));
+['c','f','w'].forEach(k=>$('#p-'+k).addEventListener('change',e=>{S.p[k]=e.target.value;save()}));
+document.addEventListener('click',e=>{
+ const b=e.target.closest('.opt');if(!b)return;
+ if(b.dataset.pk){S.p[b.dataset.pk]=b.dataset.v;b.parentNode.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x===b));$('#qp-'+b.dataset.pk).classList.remove('miss');
+  if(b.dataset.pk==='s'){if(b.dataset.v==='fr'){S.p.l='j';$$('#p-l .opt').forEach(x=>x.classList.toggle('on',x.dataset.v==='j'));$('#qp-l').classList.remove('miss')}save();rQs();return}}
+ else if(b.dataset.q){S.a[b.dataset.q]=+b.dataset.i;b.parentNode.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x===b));$('#q-'+b.dataset.q).classList.remove('miss');prog()}
+ save()});
+$('#go').addEventListener('click',()=>{
+ const miss=[];if(!S.p.l)miss.push('qp-l');if(!S.p.s)miss.push('qp-s');Q.forEach(q=>{if(S.a[q.id]==null)miss.push('q-'+q.id)});
+ $$('.miss').forEach(x=>x.classList.remove('miss'));
+ if(miss.length){miss.forEach(id=>$('#'+id).classList.add('miss'));$('#'+miss[0]).scrollIntoView({behavior:'smooth',block:'center'});$('#gomsg').textContent=miss.length+' left to answer. They are marked.';return}
+ $('#gomsg').textContent='';location.hash='score'});
+
+/* ---------- Render: score ---------- */
+function needCheck(el){el.innerHTML='<div class="card empty"><h2>Do the 2-minute check first</h2><p class="muted">Your score, plan and report are built from your answers.</p><a class="btn" href="#check">Start the check</a></div>'}
+function ring(t,lbl){const r=84,c=2*Math.PI*r,d=c*t/100;
+ return '<svg class="ring" viewBox="0 0 200 200" role="img" aria-label="Score '+t+' out of 100"><circle cx="100" cy="100" r="'+r+'" fill="none" stroke="var(--line)" stroke-width="16"/><circle cx="100" cy="100" r="'+r+'" fill="none" stroke="#e8b84b" stroke-width="16" stroke-linecap="round" stroke-dasharray="'+d.toFixed(1)+' '+c.toFixed(1)+'" transform="rotate(-90 100 100)"/><text x="100" y="104" text-anchor="middle" font-family="Sora, Inter, sans-serif" font-size="52" font-weight="700" fill="currentColor">'+t+'</text><text x="100" y="134" text-anchor="middle" font-size="15" fill="var(--mut)">'+(lbl||'out of 100')+'</text></svg>'}
+const band=v=>v<10?['Weak','weak']:v<15?['Needs work','']:['Strong','ok'];
+function rScore(){const el=$('#v-score');if(!complete())return needCheck(el);
+ const {sc,tot}=calc(),P=pains(),nm=S.p.n?esc(S.p.n)+', your':'Your';
+ let urg='';const w=+S.p.w;
+ if(S.p.s==='lo'&&w===3)urg='<div class="note w">You have been looking for more than 6 months. That usually means the method is broken, not you. Follow the 4-week plan exactly, then take this check again.</div>';
+ else if(S.p.s==='np')urg='<div class="note w">You are on notice or your company is not safe. Speed matters. Start with problem 1 today.</div>';
+ else if(isFr())urg='<div class="note">For freshers, the biggest wins are a sharp 1-page resume, 2 or 3 real projects, and talking to seniors from your college. The plan is built around that.</div>';
+ el.innerHTML='<div class="card"><div class="scorebox"><div>'+ring(tot)+'</div><div><h2>'+nm+' job search score</h2><p>'+esc(verdict(tot))+'</p>'+
+  Object.keys(AR).map(k=>{const b=band(sc[k]);return '<div class="vit"><span>'+esc(AR[k])+'</span><div class="t"><i style="width:'+(sc[k]*5)+'%"></i></div><b>'+sc[k]+'/20 <span class="tag '+b[1]+'">'+b[0]+'</span></b></div>'}).join('')+
+  '</div></div></div>'+urg+
+  '<h2>'+(P.length===1?'Your biggest problem':'Your '+P.length+' biggest problems')+'</h2>'+
+  (P.length?P.map((x,i)=>{const F=fixText(x);return '<div class="card pain"><span class="n">'+(i+1)+'</span><h3>'+esc(F.t)+'</h3><p class="why">'+esc(F.w)+'</p><p><b>Fix:</b> '+esc(F.f)+'</p></div>'}).join(''):'<div class="card"><p>No big problems found. Keep going and focus on interviews.</p></div>')+
+  '<div class="note small">Found this useful? Tell Sandesh in the <a href="#suggest">Suggestion box</a>, or <a href="#champions">become a ★ Career Champion</a> and share it with people who need it.</div>'+'<div class="row"><a class="btn" href="#plan">See my 4-week plan</a><a class="btn alt" href="#resume">Review my resume</a><a class="btn alt" href="#market">See the market numbers</a></div>'+
+  ctaBox('This score shows where you are stuck. Your exact case may need more.','In a Career Clinic or a private call, Sandesh looks at your resume, your profile and your target, and tells you exactly what to change first.')}
+
+/* ---------- Render: plan ---------- */
+function rPlan(){const el=$('#v-plan');if(!complete())return needCheck(el);
+ const W=planWeeks(),all=W.flatMap(w=>w.t),dn=all.filter(t=>S.done[t.id]).length,sit=SIT[S.p.s],T=tgt();
+ el.innerHTML='<h2>Your 4-week plan</h2><p class="muted">Built for a '+esc((LV[S.p.l]||'').split(' (')[0].toLowerCase())+(isFr()?' fresher':'')+' who is '+esc((ST[S.p.s]||'').toLowerCase())+'. Gold tags fix your weakest areas. Ticks are saved in this browser.</p>'+
+ '<div class="note"><b>Your daily time:</b> '+esc(sit.d)+'</div>'+
+ '<div class="row" style="margin-bottom:14px"><button class="btn" id="xl" '+(dl?'':'hidden')+'>Download as Excel plan + tracker</button><span class="small muted">Plan, weekly targets and a job tracker with formulas.</span></div>'+
+ '<div class="prog" style="position:static"><div class="bar"><i style="width:'+(dn/all.length*100)+'%"></i></div><span class="small muted">'+dn+' of '+all.length+' done</span></div>'+
+ '<div class="card"><h3>Your weekly targets</h3><div class="scroll"><table class="tg"><thead><tr><th>Target</th><th>Week 1</th><th>Week 2</th><th>Week 3</th><th>Week 4</th></tr></thead><tbody>'+
+  TGN.map((n,i)=>'<tr><td>'+esc(n)+'</td>'+T[i].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><p class="small muted" style="margin:8px 0 0">Set for your level. Track the actuals in the Excel tracker.</p></div>'+
+ W.map(w=>{const d=w.t.filter(t=>S.done[t.id]).length;return '<div class="card week"><h3><span>'+esc(w.h)+'</span><span class="small muted">'+d+'/'+w.t.length+'</span></h3><p class="goal">'+esc(w.goal)+'</p><div class="snote"><b>Sandesh says:</b> '+esc(w.note)+'</div>'+
+  w.t.map(t=>'<label class="task'+(S.done[t.id]?' done':'')+'"><input type="checkbox" data-task="'+esc(t.id)+'"'+(S.done[t.id]?' checked':'')+'><div class="tb"><div class="tt">'+esc(t.t)+(t.e?'<em>for you</em>':'')+'</div><div class="th">'+esc(t.h)+'</div><div class="tm"><span>'+esc(t.tm)+'</span><span>Done when: '+esc(t.d)+'</span></div></div></label>').join('')+'</div>'}).join('')+
+ ctaBox('This plan is the basics. Want it built around your exact situation?','Sandesh can go through your plan, your target list and your first messages with you, in a 5-person clinic or a private call.');
+ const x=$('#xl');if(x)x.onclick=dlExcel;bindLinks(el)}
+document.addEventListener('change',e=>{const id=e.target.dataset&&e.target.dataset.task;if(id==null)return;if(e.target.checked)S.done[id]=1;else delete S.done[id];save();const y=scrollY;rPlan();scrollTo(0,y)});
+
+async function dlExcel(){const b=$('#xl');b.disabled=true;
+ try{await load('lib/xlsx.full.min.js');
+  const W=planWeeks(),T=tgt(),wb=XLSX.utils.book_new();
+  const rows=[['LinkedMaster Career Copilot: your 4-week plan'+(S.p.n?' for '+S.p.n:'')],['Type Y in the Done column when a task is finished. Progress updates by itself.'],['Progress',null],[],['Week','Task','How to do it','Time','Done when','For you','Done (Y)']];
+  W.forEach(w=>w.t.forEach(t=>rows.push([w.h,t.t,t.h,t.tm,t.d,t.e?'Yes':'',S.done[t.id]?'Y':''])));
+  const last=rows.length;const ws=XLSX.utils.aoa_to_sheet(rows);
+  ws['B3']={t:'n',f:'COUNTIF(G6:G'+last+',"Y")/COUNTA(B6:B'+last+')',z:'0%'};
+  ws['!cols']=[{wch:24},{wch:40},{wch:70},{wch:14},{wch:44},{wch:9},{wch:9}];
+  XLSX.utils.book_append_sheet(wb,ws,'Plan');
+  const t2=[['Weekly targets. Fill in the Actual columns.'],[],['Metric','W1 target','W1 actual','W2 target','W2 actual','W3 target','W3 actual','W4 target','W4 actual','Total target','Total actual','% of target']];
+  TGN.forEach((n,i)=>t2.push([n,T[i][0],null,T[i][1],null,T[i][2],null,T[i][3],null]));
+  ['Replies received','Interviews','Offers'].forEach(n=>t2.push([n,null,null,null,null,null,null,null,null]));
+  const ws2=XLSX.utils.aoa_to_sheet(t2);
+  for(let r=4;r<=t2.length;r++){ws2['J'+r]={t:'n',f:'B'+r+'+D'+r+'+F'+r+'+H'+r};ws2['K'+r]={t:'n',f:'C'+r+'+E'+r+'+G'+r+'+I'+r};ws2['L'+r]={t:'n',f:'IF(J'+r+'=0,"",K'+r+'/J'+r+')',z:'0%'}}
+  const rr=t2.length+2;ws2['A'+rr]={t:'s',v:'Reply rate (replies / messages)'};ws2['B'+rr]={t:'n',f:'IF(K4=0,"",K7/K4)',z:'0%'};
+  ws2['A'+(rr+1)]={t:'s',v:'Interview rate (interviews / applications)'};ws2['B'+(rr+1)]={t:'n',f:'IF(K6=0,"",K8/K6)',z:'0%'};
+  ws2['!ref']='A1:L'+(rr+1);ws2['!cols']=[{wch:40}].concat(Array(11).fill({wch:11}));
+  XLSX.utils.book_append_sheet(wb,ws2,'Targets');
+  const t3=[['Job search tracker. One row per company or person.'],[],['Date','Company','Role','Contact person','Channel (referral, portal, recruiter, direct)','Status','Follow up on','Next step','Notes']];
+  const ws3=XLSX.utils.aoa_to_sheet(t3);
+  for(let r=4;r<=103;r++)ws3['G'+r]={t:'s',f:'IF(A'+r+'="","",A'+r+'+5)',z:'dd-mmm-yy'};
+  ws3['!ref']='A1:I103';ws3['!cols']=[{wch:12},{wch:24},{wch:24},{wch:22},{wch:22},{wch:16},{wch:12},{wch:24},{wch:30}];
+  XLSX.utils.book_append_sheet(wb,ws3,'Tracker');
+  const buf=XLSX.write(wb,{type:'array',bookType:'xlsx'});
+  await dl.save({filename:'LinkedMaster-4-week-plan.xlsx',data:buf});toast('Excel plan saved.')}
+ catch(e){toast(e&&e.code==='declined'?'Download cancelled.':'Could not create the Excel file here. Try again in Claude.')}
+ finally{b.disabled=false}}
+
+/* ---------- Render: market ---------- */
+function fact(f){return '<div class="card fact"><div class="n">'+esc(f.n)+'</div><p>'+esc(f.t)+'</p><p class="src">Source: <a href="'+esc(f.u)+'" target="_blank" rel="noopener">'+esc(f.s)+'</a></p></div>'}
+function rMarket(){const el=$('#v-market'),c=ctry(),cf=CF[c];
+ el.innerHTML='<h2>The job market, in real numbers</h2><p class="muted">Every number has a source you can click. Checked 27 Nov 2026.</p>'+
+ '<h3>Everywhere</h3><div class="grid3">'+GF.map(fact).join('')+'</div>'+
+ '<h3 style="margin-top:20px">'+esc(C[c])+'</h3>'+(cf?'<div class="'+(cf.length===4?'grid4':'grid3')+'">'+cf.map(fact).join('')+'</div>':'<div class="note small">We don\'t have verified local numbers for '+esc(C[c])+' yet, so we are not showing any. The global numbers above apply to you.</div>')+
+ '<div class="g2" style="margin-top:16px"><div class="card"><h3>What this means at your level</h3><p>'+esc(isFr()?LVN.fr:LVN[lv()]||LVN.m)+'</p></div>'+
+ '<div class="card"><h3>Where to search in '+esc(C[c])+'</h3><p>'+esc(PORT[c])+'</p></div>'+
+ '<div class="card"><h3>Resume rules in '+esc(C[c])+'</h3><p>'+esc(NORM[c])+'</p></div>'+
+ '<div class="card"><h3>Find your salary range</h3><p>'+esc(SAL[c]||SAL.OT)+'</p><p class="small muted">Use 2 or 3 sources. One source alone can mislead.</p></div></div>'+
+ '<p class="small muted">Field-by-field numbers (IT, manufacturing, sales, finance, HR and more) are coming in a weekly update for community members.</p>'}
+
+/* ---------- AI core ---------- */
+let sample=null,dl=null,ctrl=null,busy=false;
+const STYLE='Write in simple, plain English. Short sentences. Sound like a real person, not a brochure. Do not use these words: leverage, synergy, passionate, results-driven, dynamic, delve, spearheaded, transformative, furthermore. Do not use em dashes. Do not use markdown symbols like ** or # or bullets made with *. Use plain line breaks and simple dashes for lists. Never invent numbers, companies or facts about the person. Where a number is needed and not given, write [add number] so they can fill it in.';
+function ctx(){const p=S.p,P=complete()?pains().map(x=>fixText(x).t).join('; '):'not done yet';
+ return 'About the job seeker: name '+(p.n||'not given')+'; wants to work in '+C[ctry()]+'; level '+(LV[p.l]||'not given')+'; situation '+(ST[p.s]||'not given')+'; field '+(p.f||'not given')+'; current or last role '+(p.r||'not given')+'; target role '+(p.t||'not given')+'; searching for '+(WK[+p.w]||'not given')+'. '+(complete()?'Job search score '+calc().tot+'/100. Biggest problems: '+P+'.':'')+(ctry()==='IN'?' Use Indian English and Indian context (CTC, notice period, Naukri).':'')}
+const NUDGE='Finish with one short last line that starts with "Next step:" and says which part of this would gain most from a personal review with Sandesh Siddaram in his Career Clinic. Keep it to one line, no hard selling. ';
+const MOD=b=>b?{model:'claude-opus-5-5',modelTier:'complex',effort:'medium'}:{model:'claude-sonnet-5-5',modelTier:'default',effort:'low'};
+function setBusy(on){busy=on;$$('[data-run],[data-rv],[data-rw],[data-rep]').forEach(b=>b.disabled=on||!sample);$$('.stop').forEach(s=>s.hidden=!on)}
+function errMsg(e){const c=e&&e.code;if(c==='unavailable')return window.WEB?'This AI part runs inside Claude. Open the AI version of this tool: '+ART:'AI needs this page open inside Claude, signed in.';return c==='not_granted'?'Claude did not get permission. Click the button again and choose Allow.':c==='rate_limited'?'You have hit your Claude usage limit for now. Wait a while or try the Quick button. Claude Pro gives much more room.':(e&&e.name==='AbortError')||c==='aborted'?'Stopped.':'Something went wrong. Please try again. If it keeps failing, check the Help tab.'}
+async function ask(input,better,onText){
+ if(!sample)throw{code:'unavailable'};if(busy)throw{code:'busy'};
+ ctrl=new AbortController();const o=Object.assign(MOD(better),{signal:ctrl.signal,cache:false});if(onText)o.onText=onText;
+ setBusy(true);try{return await sample(input,o)}finally{setBusy(false);ctrl=null}}
+function pj(t){const a=t.indexOf('{'),b=t.lastIndexOf('}');if(a<0||b<=a)throw new Error('no json');return JSON.parse(t.slice(a,b+1))}
+$$('.stop').forEach(s=>s.addEventListener('click',()=>{if(ctrl)ctrl.abort()}));
+
+const PR={
+head:()=>'You are a senior recruiter and LinkedIn profile expert.\n'+ctx()+'\nWhat they are best at: '+($('#h-best').value||'not given')+'\nTheir results: '+($('#h-res').value||'not given')+'\n\nWrite:\n1. Three LinkedIn headline options, each under 200 characters. Format: target role | 2 key skills | one proof.\n2. An About section of 150 to 220 words in first person. Start with what they do and for whom. Then 2 or 3 results. End with what role they are open to and how to reach them.\n3. The 10 keywords a recruiter would search for this target role.\n'+NUDGE+STYLE,
+res:()=>'You are a senior recruiter who rewrites resumes.\n'+ctx()+'\nResume points:\n'+($('#r-pts').value||'')+'\n\nRewrite each point. For each give:\nBefore: (their point)\nAfter: (one line, starts with a strong verb, shows the result with a number)\nWhy: (one short line on what was weak)\nIf a number is missing, use [add number]. End with 2 lines on the common mistake across their points.\n'+NUDGE+STYLE,
+out:()=>'You are a career coach who writes short, human outreach messages.\n'+ctx()+'\nWrite to: '+$('#m-who').value+'. Company: '+($('#m-co').value||'not given')+'. Role: '+($('#m-role').value||'not given')+'. Link between them: '+($('#m-link').value||'none')+'.\n\nWrite:\n1. A LinkedIn connection note under 280 characters.\n2. A follow-up message under 120 words.\n3. A short email version with a subject line.\nRules: personal, specific, no begging, no long life story. Ask for one small thing (advice, 15 minutes, or a name). Never ask for a job directly in the first message.\n'+NUDGE+STYLE};
+const PRESETS=['Why am I not getting interview calls?','How do I explain my layoff or job gap?','How do I answer "what is your expected salary"?','Should I accept a lower title to get in?','How do I ask for a referral without sounding desperate?','Give me a mock interview question for my target role and wait for my answer'];
+async function run(kind,better){
+ if(!sample||busy)return;let input,out;
+ if(kind==='chat'){const q=$('#c-in').value.trim();if(!q){toast('Type a question first.');return}
+  S.chat.push({role:'user',content:q});$('#c-in').value='';S.chat=S.chat.slice(-12);while(S.chat.length&&S.chat[0].role!=='user')S.chat.shift();
+  input=S.chat.map((m,i)=>i===0?{role:'user',content:'You are a practical, honest job search expert with 20+ years of hiring experience. Give specific advice for this person, not general tips. Keep answers under 250 words unless asked for more. When a personal review would truly help their case, say so in one line and mention Sandesh Siddaram\'s Career Clinic; otherwise don\'t.\n'+STYLE+'\n'+ctx()+'\n\nQuestion: '+m.content}:m);
+  rChat();out=document.createElement('div');out.className='msg a';$('#chatlog').appendChild(out)}
+ else{if(kind==='res'&&!$('#r-pts').value.trim()){toast('Paste your resume points first.');return}
+  input=PR[kind]();out=$('#o-'+kind);$('[data-copy="o-'+kind+'"]').hidden=true}
+ out.textContent='Thinking...';$('#ai-msg').textContent=better?'Writing the better answer. This can take a minute.':'Writing...';
+ try{const r=await ask(input,better,({text})=>{if(text)out.textContent=text});out.textContent=r.text+(r.truncated?'\n\n(The answer was cut short. Ask again for the rest.)':'');
+  if(kind==='chat'){S.chat.push({role:'assistant',content:r.text});save()}else{$('[data-copy="o-'+kind+'"]').hidden=false;S['ai_'+kind]=r.text;save()}
+  $('#ai-msg').textContent='Done.'}
+ catch(e){const m=errMsg(e);out.textContent=(e&&e.text?e.text+'\n\n':'')+m;$('#ai-msg').textContent='';if(kind==='chat'){S.chat.pop();save()}}}
+function rChat(){$('#chatlog').innerHTML=S.chat.map(m=>'<div class="msg '+(m.role==='user'?'u':'a')+'">'+esc(m.content)+'</div>').join('')}
+$('#presets').innerHTML=PRESETS.map(p=>'<button type="button">'+esc(p)+'</button>').join('');
+$('#presets').addEventListener('click',e=>{const b=e.target.closest('button');if(b){$('#c-in').value=b.textContent;$('#c-in').focus()}});
+$('#tools').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$$('#tools button').forEach(x=>x.classList.toggle('on',x===b));$$('[data-p]').forEach(p=>p.hidden=p.dataset.p!==b.dataset.t)});
+$('#v-ai').addEventListener('click',e=>{const r=e.target.closest('[data-run]');if(r){run(r.dataset.run,r.dataset.b==='1');return}
+ const c=e.target.closest('[data-copy]');if(c){navigator.clipboard.writeText($('#'+c.dataset.copy).textContent).then(()=>toast('Copied.'),()=>toast('Copy failed. Select the text and copy it.'))}});
+$('#c-clear').addEventListener('click',()=>{S.chat=[];save();rChat()});
+function rAI(){['head','res','out'].forEach(k=>{if(S['ai_'+k]&&!$('#o-'+k).textContent){$('#o-'+k).textContent=S['ai_'+k];$('[data-copy="o-'+k+'"]').hidden=false}});rChat();setBusy(busy);
+ $('#ai-cta').innerHTML=ctaBox('AI gives you a strong first draft. A human eye catches what it misses.','Bring your LinkedIn, resume and messages to a Career Clinic and Sandesh will review them with you.');}
+
+/* ---------- Resume ---------- */
+const RMAX=5*1024*1024;
+async function readFile(f){
+ if(f.size>RMAX)throw new Error('This file is over 5 MB. Please upload a smaller file or paste the text.');
+ const n=f.name.toLowerCase(),buf=await f.arrayBuffer();
+ if(n.endsWith('.pdf')){await load('lib/pdf.min.js');pdfjsLib.GlobalWorkerOptions.workerSrc='lib/pdf.worker.min.js';
+  const pdf=await pdfjsLib.getDocument({data:buf}).promise;let t='';
+  for(let i=1;i<=Math.min(pdf.numPages,6);i++){const pg=await pdf.getPage(i);const tc=await pg.getTextContent();t+=tc.items.map(x=>x.str+(x.hasEOL?'\n':' ')).join('')+'\n'}
+  return t}
+ if(n.endsWith('.docx')){await load('lib/mammoth.browser.min.js');const r=await mammoth.extractRawText({arrayBuffer:buf});return r.value}
+ if(n.endsWith('.txt'))return new TextDecoder().decode(buf);
+ throw new Error('Please upload a PDF, Word (.docx) or text file.')}
+function clean(t){return t.replace(/[ \t]+/g,' ').replace(/\n\s*\n\s*\n+/g,'\n\n').trim().slice(0,15000)}
+async function onFile(f){const m=$('#r-fmsg');m.textContent='Reading '+f.name+'...';
+ try{const t=clean(await readFile(f));if(t.length<200){m.textContent='We could read very little text from this file. It may be a scanned image. Please paste your resume text below.';return}
+  $('#r-text').value=t;S.rtext=t;save();m.textContent='Read '+f.name+'. Check the text below, then review or rewrite.';steps()}
+ catch(e){m.textContent=(e&&e.message&&!/load/.test(e.message))?e.message:'Could not read this file here. Please paste your resume text below.'}}
+$('#r-file').addEventListener('change',e=>{const f=e.target.files[0];if(f)onFile(f);e.target.value=''});
+const dz=$('#drop');['dragover','dragenter'].forEach(v=>dz.addEventListener(v,e=>{e.preventDefault();dz.classList.add('over')}));
+['dragleave','drop'].forEach(v=>dz.addEventListener(v,e=>{e.preventDefault();dz.classList.remove('over')}));
+dz.addEventListener('drop',e=>{const f=e.dataTransfer.files[0];if(f)onFile(f)});
+$('#r-text').addEventListener('input',e=>{S.rtext=e.target.value;save();steps()});
+['w-role','w-jd','w-wins','w-skills','w-hide','w-len'].forEach(id=>$('#'+id).addEventListener('input',e=>{S.w=S.w||{};S.w[id]=e.target.value;save()}));
+function steps(){const n=S.rw?3:S.rv?2:(S.rtext||'').length>200?1:0;$$('#r-steps span').forEach(s=>s.classList.toggle('on',+s.dataset.s<=n||(+s.dataset.s===1)))}
+const RTXT=()=>($('#r-text').value||'').trim();
+
+function rvPrompt(b){return 'You are an expert resume writer and senior recruiter with 20+ years of hiring experience. Review this resume honestly, for this person and their target role.\n'+ctx()+'\nCountry resume norms: '+NORM[ctry()]+'\n\nRESUME:\n'+RTXT()+'\n\n'+
+ 'Return ONLY valid JSON, no other text, in this shape:\n{"score":0-100,"verdict":"one honest line","dims":[{"name":"ATS readability","score":0-10,"note":"one line"},{"name":"Impact and numbers","score":0-10,"note":""},{"name":"Clear target role","score":0-10,"note":""},{"name":"Keywords for target role","score":0-10,"note":""},{"name":"Structure and length","score":0-10,"note":""},{"name":"Language and tone","score":0-10,"note":""}],"strengths":["..."],"fixes":[{"issue":"","why":"","fix":"","example":""}],"keywords_missing":["..."],"red_flags":["..."],"personal_review":"one line: what an experienced human reviewer like Sandesh Siddaram would check that this AI review cannot (for example fit for specific companies, how to tell your story)"'+(b?',"line_rewrites":[{"before":"exact line from resume","after":"better line"}]':'')+'}\n'+
+ (b?'Give 8 to 10 fixes in order of impact, 3 strengths, up to 12 missing keywords, any red flags (gaps, job hopping, vague titles, personal details, length), and 6 to 8 line rewrites of their weakest lines.':'Give the 4 most important fixes, 2 strengths, up to 8 missing keywords and any red flags.')+
+ ' Be specific to this resume. Quote their words where useful. Score strictly: an average resume is 50 to 60. In "after" lines, never invent numbers; use [add number]. '+STYLE}
+async function review(b){if(RTXT().length<200){toast('Upload or paste your resume first.');$('#drop').scrollIntoView({behavior:'smooth',block:'center'});return}
+ S.rtext=RTXT();const o=$('#rv-out');o.innerHTML='<div class="out">Reading your resume'+(b?' line by line. This can take a minute or two.':'...')+'</div>';
+ try{const r=await ask(rvPrompt(b),b,({text})=>{if(text)o.firstChild.textContent='Writing your review... '+Math.min(99,Math.round(text.length/(b?60:30)))+'%'});
+  const j=pj(r.text);S.rv=j;S.rvb=b;save();rRv();steps()}
+ catch(e){o.innerHTML='<div class="out">'+esc(e&&e.code||e&&e.name==='AbortError'?errMsg(e):'The review came back in an odd format. Please try again.')+'</div>'}}
+function rRv(){const j=S.rv,o=$('#rv-out');if(!j){o.innerHTML='';return}const n=v=>Math.max(0,Math.min(+v||0,j===0?0:100));
+ const L=a=>Array.isArray(a)?a:[];
+ o.innerHTML='<div class="scorebox" style="margin-top:16px"><div>'+ring(n(j.score),'resume score')+'</div><div><p><b>'+esc(j.verdict)+'</b></p>'+
+  L(j.dims).map(d=>'<div class="vit"><span>'+esc(d.name)+'</span><div class="t"><i style="width:'+(Math.min(10,+d.score||0)*10)+'%"></i></div><b>'+esc(d.score)+'/10</b></div><p class="small muted" style="margin:2px 0 6px">'+esc(d.note)+'</p>').join('')+'</div></div>'+
+  (L(j.strengths).length?'<h3 style="margin-top:14px">What works</h3><ul>'+L(j.strengths).map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul>':'')+
+  '<h3 style="margin-top:14px">Fix these, in this order</h3>'+L(j.fixes).map((f,i)=>'<div class="fix"><b>'+(i+1)+'. '+esc(f.issue)+'</b><p class="muted" style="margin:2px 0">'+esc(f.why)+'</p><p style="margin:2px 0"><b>Fix:</b> '+esc(f.fix)+'</p>'+(f.example?'<div class="ex">'+esc(f.example)+'</div>':'')+'</div>').join('')+
+  (L(j.keywords_missing).length?'<h3 style="margin-top:14px">Keywords missing for your target role</h3><div class="chips">'+L(j.keywords_missing).map(k=>'<span>'+esc(k)+'</span>').join('')+'</div>':'')+
+  (L(j.red_flags).length?'<h3 style="margin-top:14px">Red flags a recruiter will notice</h3><div class="chips w">'+L(j.red_flags).map(k=>'<span>'+esc(k)+'</span>').join('')+'</div>':'')+
+  (L(j.line_rewrites).length?'<h3 style="margin-top:14px">Line by line</h3>'+L(j.line_rewrites).map(x=>'<div class="ba"><div>'+esc(x.before)+'</div><div><b>'+esc(x.after)+'</b></div></div>').join(''):'')+
+  (j.personal_review?'<div class="note small" style="margin-top:12px"><b>What a person would add:</b> '+esc(j.personal_review)+' <a href="#start">See the Career Clinic</a></div>':'')+'<p class="small muted" style="margin-top:12px">Next: answer the 5 questions below and get the rewritten resume.</p>'}
+$('#v-resume').addEventListener('click',e=>{const a=e.target.closest('[data-rv]');if(a){review(a.dataset.rv==='1');return}
+ const w=e.target.closest('[data-rw]');if(w){rewrite(w.dataset.rw==='1');return}
+ if(e.target.closest('#rw-dl'))payAsk(dlResume)});
+
+function rwPrompt(b){const v=id=>($('#'+id).value||'').trim()||'not given';
+ return 'You are a world-class resume writer and senior recruiter. Rewrite this person\'s resume into a clean, ATS-friendly resume that gets interviews for their target role.\n'+ctx()+'\nCountry resume norms: '+NORM[ctry()]+'\n\nCURRENT RESUME:\n'+RTXT()+'\n\nTHEIR ANSWERS:\n1. Target role: '+v('w-role')+'\n2. Job post to match: '+v('w-jd').slice(0,4000)+'\n3. Proudest results: '+v('w-wins')+'\n4. Skills to highlight: '+v('w-skills')+'\n5. To explain or play down: '+v('w-hide')+'\nLength: '+$('#w-len').value+' page(s).\n'+
+ (S.rv?'Earlier review found these problems: '+(S.rv.fixes||[]).map(f=>f.issue).join('; ')+'\n':'')+
+ '\nRULES: Keep every real employer, title, date, degree and contact detail from the current resume. Never invent employers, titles, dates, degrees or numbers. Where a number would help and is not given, write [add number]. Headline = target role. Summary 3 to 4 lines, specific, no cliches. Bullets start with a strong verb and show a result; recent roles 4 to 6 bullets, older roles 2 to 3. Use keywords from the job post naturally. Handle gaps honestly in a neutral way. '+(isFr()?'This is a fresher: put education and projects before experience. ':'')+STYLE+'\n\n'+
+ 'Return ONLY valid JSON, no other text:\n{"name":"","headline":"","contact":"phone | email | city | LinkedIn URL, from the resume","summary":"","skills":["max 14"],"experience":[{"title":"","company":"","location":"","dates":"","bullets":[""]}],"projects":[{"name":"","bullets":[""]}],"education":[{"degree":"","school":"","year":""}],"certifications":[""],"awards":[""],"notes_for_you":["2 to 4 short notes on what to fill in or check; the last one says which part of this resume would gain most from a personal review with Sandesh Siddaram"]}'}
+async function rewrite(b){if(RTXT().length<200){toast('Upload or paste your resume first.');return}
+ if(!$('#w-role').value.trim()){toast('Answer question 1: the role you are targeting.');$('#w-role').focus();return}
+ const o=$('#rw-out');$('#rw-msg').textContent=b?'Writing your resume with the stronger model. This can take 1 to 2 minutes.':'Writing your resume...';o.innerHTML='';
+ try{const r=await ask(rwPrompt(b),b,({text})=>{if(text)$('#rw-msg').textContent='Writing your resume... '+Math.min(99,Math.round(text.length/45))+'%'});
+  const j=pj(r.text);S.rw=j;save();$('#rw-msg').textContent='Done. Check it, then download the Word file and edit anything you like.';rRw();steps()}
+ catch(e){$('#rw-msg').textContent=e&&(e.code||e.name==='AbortError')?errMsg(e):'The resume came back in an odd format. Please try again.'}}
+const L=a=>Array.isArray(a)?a.filter(Boolean):[];
+function rRw(){const j=S.rw,o=$('#rw-out');if(!j){o.innerHTML='';return}
+ const sec=(h,b)=>b?'<h4>'+h+'</h4>'+b:'';
+ o.innerHTML='<div class="row" style="margin:12px 0"><button class="btn" id="rw-dl"'+(dl?'':' hidden')+'>Download as Word (.docx)</button><span class="small muted">Edit it in Word or Google Docs.</span></div>'+
+ (L(j.notes_for_you).length?'<div class="note small"><b>Before you send it:</b><br>'+L(j.notes_for_you).map(esc).join('<br>')+'</div>':'')+
+ '<div class="rsm"><h1>'+esc(j.name)+'</h1><div class="hl">'+esc(j.headline)+'</div><div class="ct">'+esc(j.contact)+'</div>'+
+ sec('SUMMARY','<p style="margin:0">'+esc(j.summary)+'</p>')+
+ sec('KEY SKILLS',L(j.skills).length?'<p style="margin:0">'+L(j.skills).map(esc).join(' · ')+'</p>':'')+
+ (isFr()?sec('EDUCATION',edu(j))+sec('PROJECTS',proj(j))+sec('EXPERIENCE',exp(j)):sec('EXPERIENCE',exp(j))+sec('PROJECTS',proj(j))+sec('EDUCATION',edu(j)))+
+ sec('CERTIFICATIONS',L(j.certifications).length?'<ul>'+L(j.certifications).map(c=>'<li>'+esc(c)+'</li>').join('')+'</ul>':'')+
+ sec('AWARDS',L(j.awards).length?'<ul>'+L(j.awards).map(c=>'<li>'+esc(c)+'</li>').join('')+'</ul>':'')+'</div>';
+ $('#r-cta').innerHTML=ctaBox('A good resume gets you the call. The rest is about how you show up.','Bring this resume to a Career Clinic or a private call. Sandesh will check it against your target roles and tell you what to change for each one.');bindLinks($('#r-cta'))}
+function exp(j){const E=L(j.experience);return E.length?E.map(x=>'<div class="jr">'+esc(x.title)+(x.company?', '+esc(x.company):'')+'<span>'+esc([x.location,x.dates].filter(Boolean).join(' | '))+'</span></div><ul>'+L(x.bullets).map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul>').join(''):''}
+function proj(j){const P=L(j.projects);return P.length?P.map(x=>'<div class="jr">'+esc(x.name)+'</div><ul>'+L(x.bullets).map(b=>'<li>'+esc(b)+'</li>').join('')+'</ul>').join(''):''}
+function edu(j){const E=L(j.education);return E.length?'<ul>'+E.map(x=>'<li>'+esc([x.degree,x.school,x.year].filter(Boolean).join(', '))+'</li>').join('')+'</ul>':''}
+async function dlResume(){const j=S.rw;if(!j||!dl)return;
+ try{await load('lib/docx.js');const D=window.docx,F='Calibri';
+  const P=(text,o)=>new D.Paragraph(Object.assign({children:[new D.TextRun({text:String(text||''),font:F,size:21})],spacing:{after:60}},o||{}));
+  const H=t=>new D.Paragraph({children:[new D.TextRun({text:t,bold:true,font:F,size:22})],spacing:{before:200,after:80},border:{bottom:{style:D.BorderStyle.SINGLE,size:6,color:'999999',space:1}}});
+  const B=t=>new D.Paragraph({children:[new D.TextRun({text:String(t),font:F,size:21})],bullet:{level:0},spacing:{after:40}});
+  const kids=[new D.Paragraph({children:[new D.TextRun({text:j.name||'',bold:true,font:F,size:36})]}),
+   new D.Paragraph({children:[new D.TextRun({text:j.headline||'',bold:true,font:F,size:23,color:'333333'})]}),P(j.contact,{spacing:{after:120}})];
+  if(j.summary){kids.push(H('SUMMARY'),P(j.summary))}
+  if(L(j.skills).length){kids.push(H('KEY SKILLS'),P(L(j.skills).join(' · ')))}
+  const ex=()=>{if(!L(j.experience).length)return;kids.push(H('EXPERIENCE'));L(j.experience).forEach(x=>{kids.push(new D.Paragraph({children:[new D.TextRun({text:(x.title||'')+(x.company?', '+x.company:''),bold:true,font:F,size:22}),new D.TextRun({text:'   '+[x.location,x.dates].filter(Boolean).join(' | '),font:F,size:20,color:'555555'})],spacing:{before:120,after:40}}));L(x.bullets).forEach(b=>kids.push(B(b)))})};
+  const pr=()=>{if(!L(j.projects).length)return;kids.push(H('PROJECTS'));L(j.projects).forEach(x=>{kids.push(new D.Paragraph({children:[new D.TextRun({text:x.name||'',bold:true,font:F,size:22})],spacing:{before:100,after:40}}));L(x.bullets).forEach(b=>kids.push(B(b)))})};
+  const ed=()=>{if(!L(j.education).length)return;kids.push(H('EDUCATION'));L(j.education).forEach(x=>kids.push(B([x.degree,x.school,x.year].filter(Boolean).join(', '))))};
+  if(isFr()){ed();pr();ex()}else{ex();pr();ed()}
+  if(L(j.certifications).length){kids.push(H('CERTIFICATIONS'));L(j.certifications).forEach(c=>kids.push(B(c)))}
+  if(L(j.awards).length){kids.push(H('AWARDS'));L(j.awards).forEach(c=>kids.push(B(c)))}
+  const doc=new D.Document({creator:'LinkedMaster Career Copilot',title:(j.name||'')+' Resume',sections:[{properties:{page:{margin:{top:720,bottom:720,left:850,right:850}}},children:kids}]});
+  const blob=await D.Packer.toBlob(doc);
+  await dl.save({filename:((j.name||'My').replace(/[^A-Za-z0-9 ]/g,'').trim().replace(/ +/g,'_')||'My')+'_Resume.docx',data:blob});
+  S.rwN=(S.rwN||0)+1;save();toast('Resume saved.')}
+ catch(e){toast(e&&e.code==='declined'?'Download cancelled.':'Could not create the Word file here. Try again in Claude.')}}
+
+/* ---------- Pay what you want / share ---------- */
+let payNext=null;
+const shareMsg=()=>'I used this free career tool by Sandesh Siddaram. It checked my job search in 2 minutes, gave me a 4-week plan and fixed my resume. Free for everyone, freshers to senior leaders. Try it: '+(S.champ?champLink(S.champ.code):ART+'#ref-'+S.ref);
+function payAsk(fn,h){const m=$('#modal'),p=$('#m-pay');payNext=fn;$('#m-h').textContent=h||'Your resume is ready. Want to help the next job seeker?';
+ if(okUrl(LINKS.pay)){p.href=LINKS.pay;p.removeAttribute('data-soon')}else{p.href='#';p.dataset.soon='1'}
+ $('#m-main').hidden=false;$('#m-sh').hidden=true;$('#m-ty').hidden=true;
+ $('#m-wa').href='https://wa.me/?text='+encodeURIComponent(shareMsg());
+ bindIntl(m);m.hidden=false;$('#m-free').focus()}
+function payDone(){const m=$('#modal');m.hidden=true;const f=payNext;payNext=null;if(f)f()}
+$('#m-free').addEventListener('click',payDone);
+$('#m-pay').addEventListener('click',()=>{S.paidAsk=(S.paidAsk||0)+1;save();setTimeout(payDone,50)});
+$('#m-share').addEventListener('click',()=>{$('#m-main').hidden=true;$('#m-sh').hidden=false});
+$('#m-wa').addEventListener('click',()=>{S.shareTaps=(S.shareTaps||0)+1;save()});
+$('#m-cp').addEventListener('click',()=>navigator.clipboard.writeText(shareMsg()).then(()=>toast('Message copied. Paste it in 5 chats.'),()=>toast('Copy failed.')));
+$('#m-did').addEventListener('click',()=>{S.shared=(S.shared||0)+1;save();$('#m-sh').hidden=true;$('#m-ty').hidden=false;setTimeout(payDone,2200)});
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal'){$('#modal').hidden=true;payNext=null}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#modal').hidden){$('#modal').hidden=true;payNext=null}});
+
+/* ---------- Suggestion box ---------- */
+const FB={};
+$('#fb').addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;const g=b.parentNode,k=g.dataset.fq;
+ if(g.dataset.one){g.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x===b))}
+ else{const on=!b.classList.contains('on'),mx=+g.dataset.max||99;if(on&&g.querySelectorAll('.opt.on').length>=mx){toast('Pick up to '+mx+'.');return}b.classList.toggle('on',on)}
+ FB[k]=[...g.querySelectorAll('.opt.on')].map(x=>x.textContent)});
+function fbText(){const c=($('#fb-c').value||'').trim();
+ return 'Suggestion box: LinkedMaster Career Copilot\nUseful: '+(FB.use||['-']).join(', ')+'\nHelped most: '+(FB.best||['-']).join(', ')+'\nBuild next: '+(FB.next||['-']).join(', ')+'\nBiggest problem: '+(FB.pain||['-']).join(', ')+'\nRecommend: '+(FB.rec||['-']).join(', ')+(c?'\nComment: '+c:'')+'\n(Level: '+(LV[S.p.l]||'-')+', '+(S.p.f||'-')+', '+C[ctry()]+')'}
+$('#fb-send').addEventListener('click',()=>{if(!FB.use||!FB.use.length){toast('Answer question 1 first.');return}
+ const t=fbText();let u='https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+ if(okUrl(LINKS.feedback)&&LINKS.feedback.includes('FBTEXT'))u=LINKS.feedback.replace('FBTEXT',encodeURIComponent(t));
+ const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+ S.fbSent=1;save();$('#fb-msg').textContent=okUrl(LINKS.feedback)?'Thank you! Tap Submit on the form that opened.':'Thank you! Tap Send in WhatsApp to deliver it to Sandesh.'});
+
+function rResume(){if(!$('#r-text').value&&S.rtext)$('#r-text').value=S.rtext;
+ const w=S.w||{};['w-role','w-jd','w-wins','w-skills','w-hide','w-len'].forEach(id=>{if(w[id]!=null&&!$('#'+id).value)$('#'+id).value=w[id]});
+ if(!$('#w-role').value&&S.p.t)$('#w-role').value=S.p.t;
+ if(!w['w-len'])$('#w-len').value=isFr()||lv()==='j'?'1':lv()==='x'?'3':'2';
+ rRv();rRw();steps();setBusy(busy)}
+
+/* ---------- Champions ---------- */
+const champLink=code=>okUrl(LINKS.communityRef)&&LINKS.communityRef.includes('REFCODE')?LINKS.communityRef.replace('REFCODE',encodeURIComponent(code)):ART+'#ref-'+code;
+const champMsg=l=>'I am a LinkedMaster Career Champion. If you or someone you know is looking for a job, join Sandesh Siddaram\'s free career community. Free AI career tool, free weekly discussion call with him, and help for everyone from freshers to senior leaders. Join here: '+l;
+function showChamp(){const c=S.champ;if(!c)return;const l=champLink(c.code);$('#ch-out').hidden=false;$('#ch-link').textContent=l;
+ $('#ch-wa').href='https://wa.me/?text='+encodeURIComponent(champMsg(l));
+ let act;if(okUrl(LINKS.championForm))act=LINKS.championForm.replace('NAME',encodeURIComponent(c.n)).replace('PHONE',encodeURIComponent(c.p)).replace('EMAIL',encodeURIComponent(c.e)).replace('REFCODE',encodeURIComponent(c.code));
+ else act='https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Sandesh, please register me as a LinkedMaster Career Champion.\nName: '+c.n+'\nWhatsApp: '+c.p+'\nEmail: '+c.e+'\nChampion code: '+c.code);
+ $('#ch-act').href=act;['ch-n','ch-p','ch-e'].forEach((id,i)=>{if(!$('#'+id).value)$('#'+id).value=[c.n,c.p,c.e][i]})}
+$('#ch-make').addEventListener('click',()=>{const n=$('#ch-n').value.trim(),p=$('#ch-p').value.trim(),e=$('#ch-e').value.trim();
+ if(n.length<2){toast('Enter your full name.');return}if(!/^\+?[0-9 ]{10,16}$/.test(p)){toast('Enter a valid WhatsApp number.');return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){toast('Enter a valid email.');return}if(!$('#ch-ok').checked){toast('Please tick the consent box.');return}
+ const f=(n.split(/\s+/)[0]||'champ').toLowerCase().replace(/[^a-z]/g,'').slice(0,10)||'champ';
+ S.champ={n,p,e,code:(S.champ&&S.champ.n===n)?S.champ.code:f+'-'+String(Math.floor(1000+Math.random()*9000))};save();showChamp();
+ $('#ch-out').scrollIntoView({behavior:'smooth',block:'center'})});
+$('#ch-cp').addEventListener('click',()=>navigator.clipboard.writeText(champMsg(champLink(S.champ.code))).then(()=>toast('Message copied.'),()=>toast('Copy failed.')));
+$('#ch-cl').addEventListener('click',()=>navigator.clipboard.writeText(champLink(S.champ.code)).then(()=>toast('Link copied.'),()=>toast('Copy failed.')));
+
+function rHall(){const el=$('#hall');if(!HALL.length){el.innerHTML='<p class="muted" style="margin:0">The first Champions of the Week will be announced on Monday 7 December 2026. Your name could be here.</p>';return}
+ el.className='hall';el.innerHTML=HALL.map(h=>'<div><span><b>★</b> '+esc(h.name)+' · '+esc(h.award)+'</span><span class="small muted">'+esc(h.period)+' · '+esc(h.count)+' joined · '+esc(h.id)+'</span></div>').join('')}
+
+async function drawCert(cv,o){const x=cv.getContext('2d'),W=1080,H=1350;
+ try{await Promise.all(['600 72px Fraunces','italic 400 40px Fraunces','64px "Great Vibes"','600 24px Inter','400 24px Inter'].map(f=>document.fonts.load(f)))}catch(e){}
+ const g=x.createRadialGradient(W/2,H*0.35,100,W/2,H/2,900);g.addColorStop(0,'#173650');g.addColorStop(1,'#0b1720');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.strokeStyle='#e8b84b';x.lineWidth=4;x.strokeRect(40,40,W-80,H-80);x.lineWidth=1.5;x.strokeRect(58,58,W-116,H-116);
+ [[58,58],[W-58,58],[58,H-58],[W-58,H-58]].forEach(([a,b])=>{x.save();x.translate(a,b);x.rotate(Math.PI/4);x.fillStyle='#e8b84b';x.fillRect(-9,-9,18,18);x.restore()});
+ x.textAlign='center';x.fillStyle='#e8b84b';x.font='600 26px Inter, Arial, sans-serif';x.letterSpacing='10px';x.fillText('LINKEDMASTER',W/2+5,150);
+ x.fillStyle='#d5e2ea';x.font='500 20px Inter, Arial, sans-serif';x.letterSpacing='8px';x.fillText('CERTIFICATE OF HONOUR',W/2+4,192);x.letterSpacing='0px';
+ // medal
+ const mx=W/2,my=360;x.fillStyle='#c9302c';x.beginPath();x.moveTo(mx-64,my-128);x.lineTo(mx-26,my-128);x.lineTo(mx+8,my-40);x.lineTo(mx-34,my-40);x.closePath();x.fill();
+ x.beginPath();x.moveTo(mx+64,my-128);x.lineTo(mx+26,my-128);x.lineTo(mx-8,my-40);x.lineTo(mx+34,my-40);x.closePath();x.fill();
+ const mg=x.createLinearGradient(mx-90,my-90,mx+90,my+90);mg.addColorStop(0,'#f6d77a');mg.addColorStop(.5,'#e8b84b');mg.addColorStop(1,'#b8860b');
+ x.fillStyle=mg;x.beginPath();x.arc(mx,my,92,0,7);x.fill();x.strokeStyle='#fff4cf';x.lineWidth=4;x.beginPath();x.arc(mx,my,74,0,7);x.stroke();
+ x.fillStyle='#fff8e1';x.beginPath();for(let i=0;i<10;i++){const r=i%2?24:56,a=-Math.PI/2+i*Math.PI/5;x.lineTo(mx+r*Math.cos(a),my+r*Math.sin(a))}x.closePath();x.fill();
+ x.fillStyle='#e8b84b';x.font='600 60px Fraunces, Georgia, serif';x.fillText('Career Champion',W/2,540);
+ x.fillStyle='#ffffff';x.font='italic 400 40px Fraunces, Georgia, serif';x.fillText(o.award==='m'?'of the Month':'of the Week',W/2,596);
+ x.fillStyle='#b9cad6';x.font='400 24px Inter, Arial, sans-serif';x.fillText('This certificate is proudly presented to',W/2,672);
+ let fs=76;x.font='600 '+fs+'px Fraunces, Georgia, serif';while(x.measureText(o.name).width>880&&fs>36){fs-=4;x.font='600 '+fs+'px Fraunces, Georgia, serif'}
+ x.fillStyle='#ffffff';x.fillText(o.name,W/2,768);x.fillStyle='#e8b84b';x.fillRect(W/2-260,798,520,3);
+ const body='for bringing '+(o.count?o.count+' job seekers':'job seekers')+' to free career tools and the LinkedMaster community, helping them get seen, get ready and get hired. Thank you for joining hands with Sandesh Siddaram to give back.';
+ x.fillStyle='#d5e2ea';x.font='400 26px Inter, Arial, sans-serif';const words=body.split(' ');let line='',y=862;
+ for(const w of words){const t=line?line+' '+w:w;if(x.measureText(t).width>820){x.fillText(line,W/2,y);y+=40;line=w}else line=t}if(line)x.fillText(line,W/2,y);
+ x.fillStyle='#e8b84b';x.font='600 24px Inter, Arial, sans-serif';x.fillText(o.period||'',W/2,1050);
+ x.fillStyle='#f3e6c4';x.font='64px "Great Vibes", "Brush Script MT", cursive';x.fillText('Sandesh Siddaram',W/2,1158);
+ x.fillStyle='#e8b84b';x.fillRect(W/2-190,1178,380,2);x.fillStyle='#b9cad6';x.font='400 20px Inter, Arial, sans-serif';x.fillText('Sandesh Siddaram · Founder, LinkedMaster',W/2,1212);
+ x.fillStyle='#7f95a6';x.font='400 16px Inter, Arial, sans-serif';x.fillText('Certificate ID: '+(o.id||'-')+' · Listed in the Hall of Champions · linkedmaster.com',W/2,1262);
+ if(o.sample){x.save();x.translate(W/2,H/2);x.rotate(-Math.PI/7);x.fillStyle='rgba(255,255,255,0.10)';x.font='700 200px Inter, Arial, sans-serif';x.fillText('SAMPLE',0,60);x.restore()}}
+const SAMPLE={name:'Your Name Here',award:'w',period:'Week of 30 Nov 2026',count:12,id:'LM-SAMPLE',sample:true};
+let certCur=SAMPLE;
+async function saveCert(fn){const cv=$('#cert');if(!dl){toast('Downloads work inside Claude.');return}
+ cv.toBlob(async bl=>{try{await dl.save({filename:fn,data:bl});toast('Certificate saved.')}catch(e){toast(e&&e.code==='declined'?'Download cancelled.':'Could not save here.')}},'image/png')}
+$('#cert-dl').addEventListener('click',async()=>{certCur=SAMPLE;await drawCert($('#cert'),SAMPLE);saveCert('LinkedMaster-Champion-certificate-sample.png')});
+function issuerData(){const t=$('#is-t').value;return{name:$('#is-n').value.trim()||'Name',award:t,period:$('#is-d').value.trim(),count:$('#is-c').value.trim(),id:$('#is-id').value.trim()||'LM-'+new Date().getFullYear()+'-'+t.toUpperCase()+'-01'}}
+$('#is-go').addEventListener('click',()=>{certCur=issuerData();drawCert($('#cert'),certCur)});
+$('#is-dl').addEventListener('click',async()=>{certCur=issuerData();await drawCert($('#cert'),certCur);saveCert('LinkedMaster-Champion-'+certCur.name.replace(/[^A-Za-z0-9]+/g,'_')+'.png')});
+function rChampions(){rHall();showChamp();drawCert($('#cert'),certCur)}
+
+/* ---------- Report ---------- */
+function repPrompt(b){const W=planWeeks(),{sc}=calc();
+ return 'You are Sandesh Siddaram\'s career assistant: a senior hiring expert with 24 years of experience hiring and building teams. Write a personal career report for this job seeker, based only on the facts below.\n'+ctx()+
+ '\nArea scores out of 20: '+Object.keys(AR).map(k=>AR[k]+' '+sc[k]).join(', ')+'.\nTheir answers: '+Q.map(q=>qtext(q)+' > '+q.o[S.a[q.id]][0]).join(' | ')+
+ (S.rv?'\nResume review: score '+S.rv.score+'/100. '+(S.rv.verdict||'')+' Main fixes: '+(S.rv.fixes||[]).map(f=>f.issue).join('; '):'')+
+ '\n\nWrite these sections, each with a plain heading line in capitals:\nWHERE YOU STAND\n(4 to 6 lines, honest, specific to their level, field and situation)\nWHAT IS REALLY HOLDING YOU BACK\n(the 2 or 3 root causes behind their weak areas, and how they connect)\nYOUR NEXT 14 DAYS\n(day-by-day for days 1 to 5, then week 2 as a short list. Concrete actions with numbers)\nWHAT TO SAY\n(one 60-second "tell me about yourself" draft and one networking message, built from their profile; use [add number] where needed)\nONE HONEST WARNING\n(the one mistake people at their level and situation most often make)\n'+
+ (b?'Be detailed: 600 to 900 words.':'Be brief: 300 to 450 words.')+'\n'+NUDGE+STYLE}
+async function aiReport(b){const o=$('#rep-ai');o.textContent='Thinking...';
+ try{const r=await ask(repPrompt(b),b,({text})=>{if(text)o.textContent=text});S.ai_rep=r.text;save();o.textContent=r.text}
+ catch(e){o.textContent=(e&&e.text?e.text+'\n\n':'')+errMsg(e)}}
+function repHTML(){const {sc,tot}=calc(),P=pains(),W=planWeeks(),c=ctry(),T=tgt(),d=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+ const e=esc,bar=(v,m)=>'<div style="height:10px;background:#e3e9ed;border-radius:9px;overflow:hidden"><div style="height:100%;width:'+(v/m*100)+'%;background:#127a70"></div></div>';
+ const sec=(h,b)=>'<section><h2>'+h+'</h2>'+b+'</section>';
+ let h='<!DOCTYPE html><html><head><meta charset="utf-8"><title>Career report'+(S.p.n?' - '+e(S.p.n):'')+'</title><style>body{font:15px/1.6 Inter,Arial,sans-serif;color:#0f1a22;margin:0;background:#f4f7f9}.pg{max-width:820px;margin:0 auto;background:#fff}.hd{background:#0b1720;color:#e8eef2;padding:36px 40px}.hd b{color:#e8b84b}.hd h1{font:700 30px/1.15 Sora,Arial,sans-serif;margin:10px 0 6px;color:#fff}.hd p{margin:0;color:#b9cad6}section{padding:24px 40px;border-bottom:1px solid #e3e9ed}h2{font:700 19px Sora,Arial;margin:0 0 12px;color:#0b1720}h3{font-size:16px;margin:16px 0 4px}.sc{display:flex;gap:28px;align-items:center;flex-wrap:wrap}.big{font:700 64px/1 Sora,Arial;color:#b8860b}.row{display:grid;grid-template-columns:170px 1fr 60px;gap:12px;align-items:center;margin:6px 0}.box{background:#f4f7f9;border-radius:10px;padding:12px 14px;margin:8px 0}.note{border-left:3px solid #e8b84b;padding:6px 12px;background:#fbf6e9;margin:8px 0}table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid #e3e9ed;padding:6px;text-align:left;vertical-align:top}th{background:#f4f7f9}.mut{color:#566673;font-size:13px}pre{white-space:pre-wrap;font:inherit;margin:0}.cta{background:#0b1720;color:#e8eef2;padding:28px 40px}.cta a{color:#e8b84b}.tag{display:inline-block;background:#e8b84b;color:#0b1720;font-size:11px;border-radius:4px;padding:0 5px;margin-left:4px}@media print{body{background:#fff}section{break-inside:avoid}}</style></head><body><div class="pg">';
+ h+='<div class="hd"><div>Linked<b>Master</b> · Career Copilot</div><h1>Career report'+(S.p.n?' for '+e(S.p.n):'')+'</h1><p>'+e(LV[S.p.l])+' · '+e(ST[S.p.s])+' · '+e(S.p.f||'')+' · '+e(C[c])+'</p><p>'+e(S.p.r||'-')+' → '+e(S.p.t||'-')+' · '+d+'</p></div>';
+ h+=sec('Job search score','<div class="sc"><div class="big">'+tot+'<span style="font-size:20px;color:#566673">/100</span></div><div style="flex:1;min-width:260px"><p><b>'+e(verdict(tot))+'</b></p>'+Object.keys(AR).map(k=>'<div class="row"><span>'+e(AR[k])+'</span>'+bar(sc[k],20)+'<b>'+sc[k]+'/20</b></div>').join('')+'</div></div>');
+ h+=sec('Your biggest problems',P.map((x,i)=>{const F=fixText(x);return '<div class="box"><b>'+(i+1)+'. '+e(F.t)+'</b><br><span class="mut">'+e(F.w)+'</span><br><b>Fix:</b> '+e(F.f)+'</div>'}).join('')||'<p>No big problems found.</p>');
+ if(S.ai_rep)h+=sec('Your personal assessment','<pre>'+e(S.ai_rep)+'</pre>');
+ if(S.rv)h+=sec('Resume review','<p><b>Resume score: '+e(S.rv.score)+'/100.</b> '+e(S.rv.verdict)+'</p>'+L(S.rv.dims).map(x=>'<div class="row"><span>'+e(x.name)+'</span>'+bar(Math.min(10,+x.score||0),10)+'<b>'+e(x.score)+'/10</b></div>').join('')+'<h3>Fixes</h3>'+L(S.rv.fixes).map((f,i)=>'<div class="box"><b>'+(i+1)+'. '+e(f.issue)+'</b><br>'+e(f.fix)+'</div>').join('')+(L(S.rv.keywords_missing).length?'<p><b>Missing keywords:</b> '+L(S.rv.keywords_missing).map(e).join(', ')+'</p>':''));
+ h+=sec('Your 4-week plan','<p><b>Daily time:</b> '+e(SIT[S.p.s].d)+'</p><table><tr><th>Target</th><th>W1</th><th>W2</th><th>W3</th><th>W4</th></tr>'+TGN.map((n,i)=>'<tr><td>'+e(n)+'</td>'+T[i].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</table>'+
+  W.map(w=>'<h3>'+e(w.h)+'</h3><p class="mut">'+e(w.goal)+'</p><div class="note">'+e(w.note)+'</div><table>'+w.t.map(t=>'<tr><td style="width:24px">'+(S.done[t.id]?'☑':'☐')+'</td><td><b>'+e(t.t)+'</b>'+(t.e?'<span class="tag">for you</span>':'')+'<br>'+e(t.h)+'<br><span class="mut">'+e(t.tm)+' · Done when: '+e(t.d)+'</span></td></tr>').join('')+'</table>').join(''));
+ h+=sec('The market, in real numbers',[...GF,...(CF[c]||[])].map(f=>'<div class="box"><b style="font-size:20px;color:#8a6411">'+e(f.n)+'</b> '+e(f.t)+'<br><span class="mut">Source: <a href="'+e(f.u)+'">'+e(f.s)+'</a></span></div>').join('')+'<p><b>Where to search:</b> '+e(PORT[c])+'</p><p><b>Resume rules:</b> '+e(NORM[c])+'</p><p><b>Salary sources:</b> '+e(SAL[c]||SAL.OT)+'</p>');
+ [['head','LinkedIn headline and About'],['res','Resume points'],['out','Outreach messages']].forEach(([k,t])=>{if(S['ai_'+k])h+=sec(t,'<pre>'+e(S['ai_'+k])+'</pre>')});
+ const L2=k=>okUrl(LINKS[k])?'<a href="'+e(LINKS[k])+'">'+e(LINKS[k])+'</a>':'WhatsApp +91 83174 10045';
+ h+='<div class="cta"><h2 style="color:#fff">Next steps</h2><p>This report covers the basics. For help with your exact case, join a 5-person Career Clinic with Sandesh Siddaram (₹999, 60 min): '+L2('group')+' or book a private 20-minute call (₹1,999): '+L2('call')+'</p><p>Join the free LinkedMaster career community for weekly live classes, group calls and new free tools: '+L2('community')+'</p><p style="color:#9db0bd;font-size:13px">LinkedMaster Career Copilot · linkedmaster.com · Built with Claude</p></div></div></body></html>';
+ return h}
+function repText(){const d=document.createElement('div');d.innerHTML=repHTML().replace(/<style[\s\S]*?<\/style>/,'').replace(/<\/(section|div|h1|h2|h3|p|tr)>/g,'\n').replace(/<br>/g,'\n');return d.textContent.replace(/\n{3,}/g,'\n\n').trim()}
+function rReport(){const el=$('#v-report');if(!complete())return needCheck(el);const {tot}=calc();
+ el.innerHTML='<h2>Your career report</h2><p class="muted">Your score, problems, personal assessment, resume review, 4-week plan, market numbers and saved AI answers, in one well-designed file.</p>'+
+ '<div class="card"><h3>1. Add your personal assessment <small class="muted">(recommended)</small></h3><p class="small muted">A written assessment of where you stand, what is really holding you back, and your next 14 days. Quick works on any plan; Detailed uses the stronger model.</p>'+
+ '<div class="row"><button class="btn alt" data-rep="0">Quick assessment</button><button class="btn" data-rep="1">Detailed assessment</button><button class="btn alt stop" hidden>Stop</button></div><div class="out" id="rep-ai"></div></div>'+
+ '<div class="card"><h3>2. Download your report</h3><div class="row"><button class="btn" id="dl"'+(dl?'':' hidden')+'>Download report</button><button class="btn alt" id="cp">Copy as text</button><span class="small muted">Score '+tot+'/100'+(S.rv?' · Resume '+esc(S.rv.score)+'/100':'')+'</span></div></div>'+
+ ctaBox('Want Sandesh to read this report with you?','In a Career Clinic or a private call he will go through it, challenge your plan and tell you the 3 things to do first.');
+ if(S.ai_rep)$('#rep-ai').textContent=S.ai_rep;
+ $$('.stop').forEach(s=>s.onclick=()=>{if(ctrl)ctrl.abort()});
+ el.querySelectorAll('[data-rep]').forEach(b=>b.onclick=()=>aiReport(b.dataset.rep==='1'));
+ $('#cp').onclick=()=>navigator.clipboard.writeText(repText()).then(()=>toast('Report copied.'),()=>toast('Copy failed.'));
+ const d=$('#dl');if(d)d.onclick=()=>{const go=async()=>{try{await dl.save({filename:'LinkedMaster-career-report.html',data:repHTML()});toast('Report saved. Open it in your browser, or print it to PDF.')}catch(e){toast(e&&e.code==='declined'?'Download cancelled.':'Download not available here. Use Copy as text.')}};
+  if(!S.repAsk){S.repAsk=1;save();payAsk(go,'Your report is ready. Want to help the next job seeker?')}else go()};
+ setBusy(busy);bindLinks(el)}
+
+/* ---------- Router ---------- */
+const V=['start','champions','check','score','plan','resume','suggest','market','ai','report','about','help'],R={score:rScore,market:rMarket,plan:rPlan,resume:rResume,ai:rAI,report:rReport,about:rAbout,champions:rChampions};
+function rAbout(){bindIntl()}
+function go(force){let v=typeof force==='string'?force:location.hash.slice(1);if(!V.includes(v))v='check';
+ $$('section.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));$$('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+v));
+ $('#hero').hidden=v!=='check';{const wn=$('#webnote');if(wn)wn.hidden=!(window.WEB&&['resume','ai'].includes(v))}if(R[v])R[v]();bindLinks();bindIntl();window.scrollTo(0,0)}
+window.addEventListener('hashchange',go);
+$('#reset').addEventListener('click',()=>{S={p:{},a:{},done:{},chat:[],tg:{}};save();['head','res','out'].forEach(k=>{$('#o-'+k).textContent=''});['r-text','w-role','w-jd','w-wins','w-skills','w-hide'].forEach(id=>$('#'+id).value='');initCheck();location.hash='check';toast('Cleared.')});
+/* Always open on Check, whatever view or link the visitor came from */
+if(location.hash!=='#check'){try{history.replaceState(null,'','#check')}catch(e){}}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute('href');
+ if(h==='#q-start'){e.preventDefault();if(location.hash!=='#check')go('check');const t=document.querySelector('#v-check');if(t)t.scrollIntoView({behavior:'smooth'});return}
+ if(h===location.hash&&V.includes(h.slice(1))){e.preventDefault();go(h.slice(1))}});
+initCheck();go('check');save();setBusy(false);
+const off=on=>$$('.ai-off').forEach(x=>x.hidden=!on);
+if(window.claude&&typeof claude.use==='function'){
+ claude.use('sample').then(s=>{sample=s;off(!s);setBusy(false)}).catch(()=>off(true));
+ claude.use('user').then(u=>u&&u.isOwner()).then(o=>{if(o===true)$('#issuer').hidden=false}).catch(()=>{});
+ claude.use('downloads').then(d=>{dl=d;if(d)['#dl','#xl','#rw-dl'].forEach(id=>{const b=$(id);if(b)b.hidden=false})}).catch(()=>{});
+}else{
+ /* Website mode (e.g. Vercel): no Claude here. Normal browser downloads, AI parts point to the Claude version. */
+ window.WEB=true;off(true);
+ dl={save:async({filename,data})=>{const b=data instanceof Blob?data:new Blob([data],{type:/\.html$/.test(filename)?'text/html':'application/octet-stream'});const u=URL.createObjectURL(b);const a=document.createElement('a');a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);return{status:'saved'}}};
+ ['#dl','#xl','#rw-dl'].forEach(id=>{const b=$(id);if(b)b.hidden=false});
+ $$('.ai-link,#web-open').forEach(a=>a.href=ART);
+ go(location.hash.slice(1)||'check');
+}
+}
+
+</script>
+</body>
+</html>
